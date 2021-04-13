@@ -2,7 +2,7 @@
 
 # Navigation menu
 
-* -Introduction-
+* Introduction
   * Supported devices
 * Firmware
   * Releases
