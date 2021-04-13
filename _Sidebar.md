@@ -1,1 +1,10 @@
-test
+![OpenIPC logo](https://openipc.org/img/logo_openipc.png "OpenIPC logo")
+
+# Navigation menu
+
+* Introduction
+  * Supported devices
+* Firmware
+  * Releases
+  * Soure code
+* [Bug Reports](https://github.com/OpenIPC/openipc-v2.1/issues)
