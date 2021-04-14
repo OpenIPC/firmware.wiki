@@ -6,7 +6,7 @@
   * Supported devices
 * Firmware
   * Releases
-  * Soure code
+  * Source code
 * [Bug Reports](https://github.com/OpenIPC/openipc-v2.1/issues)
 
 -----
