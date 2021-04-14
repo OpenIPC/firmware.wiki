@@ -1,6 +1,6 @@
 ![OpenIPC logo](https://openipc.org/img/logo_openipc.png "OpenIPC logo")
 
-# Navigation menu
+# Navigation Menu
 
 * Introduction
   * [Supported devices](supported_devices)
