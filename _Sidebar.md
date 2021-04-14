@@ -3,7 +3,7 @@
 # Navigation menu
 
 * Introduction
-  * Supported devices
+  * [Supported devices](supported_devices)
 * Firmware
   * Releases
   * Source code
