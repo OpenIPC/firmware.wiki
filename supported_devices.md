@@ -1,6 +1,6 @@
-# Supported devices
+## Supported devices
 
-## Vendors
+### Vendors
 
 * XiongMai
   * Hi3516Ev200 + IMX307/SC335
