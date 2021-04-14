@@ -5,7 +5,7 @@
 * Introduction
   * [Supported devices](supported_devices)
 * Features
-  * [Majestic_streamer](majestic_streamer)
+  * [Majestic streamer](majestic_streamer)
   * [WiFi MT7601U](wifi_mt7601u)
 * Firmware
   * Releases
