@@ -10,6 +10,7 @@
 * Firmware
   * [Releases](https://t.me/s/openipc_dev)
   * [Source code](source_code)
-* [Bug Reports](https://github.com/OpenIPC/openipc-v2.1/issues)
+* Contacts
+  * [Bug Reports](https://github.com/OpenIPC/openipc-v2.1/issues)
 
 -----
