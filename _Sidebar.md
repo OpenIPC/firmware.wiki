@@ -8,7 +8,6 @@
   * [System](system_features)
   * [Majestic streamer](majestic_streamer)
   * [WiFi MT7601U](wifi_mt7601u)
-  * [WiFi RTL8188EU](wifi_rtl8188eu)
 * Firmware
   * Releases
   * [Source code](source_code)
