@@ -11,6 +11,6 @@
   * [Releases](https://t.me/s/openipc_dev)
   * [Source code](source_code)
 * Contacts
-  * [Bug Reports](https://github.com/OpenIPC/openipc-v2.1/issues)
+  * [Bug reports](https://github.com/OpenIPC/openipc-v2.1/issues)
 
 -----
