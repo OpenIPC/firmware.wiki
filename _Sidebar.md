@@ -4,11 +4,11 @@
 
 * Introduction
   * [Supported devices](supported_devices)
-* Features
-  * [System](system_features)
+* Components
+  * [System features](system_features)
   * [Majestic streamer](majestic_streamer)
 * Firmware
-  * Releases
+  * [Releases](https://t.me/s/openipc_dev)
   * [Source code](source_code)
 * [Bug Reports](https://github.com/OpenIPC/openipc-v2.1/issues)
 
