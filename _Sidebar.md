@@ -6,7 +6,6 @@
   * [Supported devices](supported_devices)
 * Features
   * [System](system_seatures)
-  * [Random Number Generator]
   * [Majestic streamer](majestic_streamer)
   * [WiFi MT7601U](wifi_mt7601u)
   * [WiFi RTL8188EU](wifi_rtl8188eu)
