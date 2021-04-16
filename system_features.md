@@ -1,6 +1,5 @@
 ## System features
 
-
 ### Random Number Generator
 
 **testing progress**
