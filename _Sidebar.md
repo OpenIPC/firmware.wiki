@@ -5,8 +5,9 @@
 * Introduction
   * [Supported devices](supported_devices)
 * Components
-  * [System features](system_features)
   * [Majestic streamer](majestic_streamer)
+  * [System features](system_features)
+  * [GPIO_settings](gpio_settings)
 * Firmware
   * [Releases](https://t.me/s/openipc_dev)
   * [Pre-releases](https://github.com/OpenIPC/openipc-2.1/releases)
