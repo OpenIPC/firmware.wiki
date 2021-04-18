@@ -6,7 +6,7 @@
 
 -----
 
-## Quick Start for Hi3516Ev300
+### Quick Start for Hi3516Ev300
 
 ```
 make prepare
