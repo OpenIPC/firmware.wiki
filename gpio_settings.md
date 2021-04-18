@@ -1,5 +1,17 @@
 ## GPIO Settings
 
+### CamHi boards
+
+| Processor   | IRCUT1 | IRCUT2 | LIGHT |
+|-------------|--------|--------|-------|
+| Hi3516Cv100 |
+| Hi3516Cv200 |
+| Hi3516Cv300 |
+| Hi3516Ev200 |
+| Hi3518Ev200 | 1      | 2      | 48    |
+
+-----
+
 ### JVT boards
 
 | Processor   | IRCUT1 | IRCUT2 | LIGHT |
