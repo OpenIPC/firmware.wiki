@@ -8,7 +8,7 @@ setenv bootcmd 'setenv setargs setenv bootargs ${bootargs}; run setargs; sf prob
 saveenv
 
 setenv osmem 32M
-setenv totalmem 64M              <= 64M for Hi3516Ev200/Hi3518Ev300 ans 128M for Hi3516Ev300
+setenv totalmem 64M              <= 64M for Hi3516Ev200 or Hi3518Ev300 based boards and 128M for Hi3516Ev300
 setenv ipaddr 192.168.1.10
 setenv serverip 192.168.1.254    <= Set you TFTP server IP
 saveenv
