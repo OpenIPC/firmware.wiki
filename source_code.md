@@ -10,8 +10,8 @@
 
 ```
 make prepare
-make BOARD=unknown_unknown_hi3516ev300_unknown board-info
-make BOARD=unknown_unknown_hi3516ev300_unknown all
+make BOARD=unknown_unknown_hi3516ev300_openipc board-info
+make BOARD=unknown_unknown_hi3516ev300_openipc all
 ```
 
 Execute the commands above and your files will be in the directory **output/images**
