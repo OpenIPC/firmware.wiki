@@ -1,4 +1,4 @@
-## For XM boards ONLY !
+## For XM boards ONLY with SoC Hi35{16Ev200,16Ev300,18Ev300} !!!
 
 ### Initial device firmware update
 
