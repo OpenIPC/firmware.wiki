@@ -29,6 +29,7 @@ Execute the commands above and your files will be in the directory **output/imag
 #
 # make busybox-{dirclean,rebuild}
 # make fwprintenv-ng-{dirclean,rebuild}
+# make hisi_gpio_scanner-{dirclean,rebuild}
 # make hisilicon-osdrv4-{dirclean,rebuild}
 # make ipctool-{dirclean,rebuild}
 # make libevent-mini-{dirclean,rebuild}
