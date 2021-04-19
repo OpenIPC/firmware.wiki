@@ -41,7 +41,7 @@ set_allocator cma
 firstboot
 ```
 
-If you have Hi3516Ev200/Hi3518Ev300 based board run this command:
+If you have Hi3516Ev200 or Hi3518Ev300 based board run this command:
 
 ```
 set_allocator hisi
