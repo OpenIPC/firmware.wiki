@@ -9,7 +9,6 @@ saveenv
 
 setenv osmem 32M
 setenv totalmem 64M              <= 64M for Hi3516Ev200/Hi3518Ev300 ans 128M for Hi3516Ev300
-setenv sensor imx307             <= Set you sensor, now supported imx307 and sc335
 setenv ipaddr 192.168.1.10
 setenv serverip 192.168.1.254    <= Set you TFTP server IP
 saveenv
@@ -28,6 +27,8 @@ sf write 0x42000000 0x250000 ${filesize}
 
 reset
 ```
+
+P.S. Firmware tested with **imx307** and **sc335** sensors only
 
 -----
 
