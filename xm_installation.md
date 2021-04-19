@@ -2,13 +2,14 @@
 
 ```
 setenv bootargs 'mem=${osmem:-32M} console=ttyAMA0,115200 panic=20 root=/dev/mtdblock3 rootfstype=squashfs init=/init mtdparts=hi_sfc:256k(boot),64k(env),2048k(kernel),5120k(rootfs),-(rootfs_data)'
-setenv bootcmd 'setenv setargs setenv bootargs ${bootargs}; run setargs; sf probe 0; sf read 0x42000000 0x50000 0x200000; bootm 0x42000000'; saveenv
+setenv bootcmd 'setenv setargs setenv bootargs ${bootargs}; run setargs; sf probe 0; sf read 0x42000000 0x50000 0x200000; bootm 0x42000000'
+saveenv
 
 setenv osmem 32M
-setenv totalmem 64M
-setenv sensor imx307
+setenv totalmem 64M              <= 64M for Hi3516Ev200/Hi3518Ev300 ans 128M for Hi3516Ev300
+setenv sensor imx307             <= Set you sensor, now supported imx307 and sc335
 setenv ipaddr 192.168.1.10
-setenv serverip 192.168.1.254
+setenv serverip 192.168.1.254    <= Set you TFTP server IP
 saveenv
 
 sf probe 0; sf lock 0
