@@ -13,7 +13,8 @@
   * [Pre-releases](https://github.com/OpenIPC/openipc-2.1/releases)
   * [Source code](source_code)
 * Installation
-  * [XM borads](xm_installation)
+  * Hi35{16Ev200,16Ev300,18Ev300}
+    * [XM borads](xm_installation)
 * Development
   * [Supported platforms](supported_platforms)
 * Contacts
