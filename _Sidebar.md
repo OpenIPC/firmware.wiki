@@ -12,6 +12,8 @@
   * [Releases](https://t.me/s/openipc_dev)
   * [Pre-releases](https://github.com/OpenIPC/openipc-2.1/releases)
   * [Source code](source_code)
+* Installation
+  * [XM borads](xm_installation)
 * Development
   * [Supported platforms](supported_platforms)
 * Contacts
