@@ -34,7 +34,16 @@ P.S. Firmware tested with **imx307** and **sc335** sensors only
 
 ### Executing a command after the first run
 
+If you have Hi3516Ev300 based board run this command:
+
 ```
 set_allocator cma
+firstboot
+```
+
+If you have Hi3516Ev200/Hi3518Ev300 based board run this command:
+
+```
+set_allocator hisi
 firstboot
 ```
