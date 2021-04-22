@@ -14,7 +14,7 @@
   * [Source code](source_code)
 * Installation
   * Vendor U-Boot
-    * [Hisi based borads](install_hisi)
+    * [Hisilicon based borads](install_hisi)
     * [XM530 based boards](install_xm530)
 * Development
   * [Supported platforms](supported_platforms)
