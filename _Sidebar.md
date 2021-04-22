@@ -15,6 +15,7 @@
 * Installation
   * Vendor U-Boot
     * [XM borads](xm_installation)
+    * [XM530 based boards](install_xm530)
 * Development
   * [Supported platforms](supported_platforms)
 * Contacts
