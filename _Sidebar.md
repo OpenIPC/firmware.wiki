@@ -15,6 +15,8 @@
 * Installation
   * Vendor U-Boot
     * [Hisilicon based borads](install_hisi)
+    * SSC335 based boards
+    * XM510 based boards
     * [XM530 based boards](install_xm530)
 * Development
   * [Supported platforms](supported_platforms)
