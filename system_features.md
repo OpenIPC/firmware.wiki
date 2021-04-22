@@ -2,13 +2,13 @@
 
 ### Random Number Generator
 
-**testing progress**
+**testing in progress**
 
 -----
 
 ### Watchdog
 
-**It WORK now on Hi3516Ev200/Hi3516Ev300 devices !**
+**It WORKs now on Hi3516Ev200/Hi3516Ev300 devices !**
 
 -----
 
