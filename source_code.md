@@ -18,6 +18,17 @@ Execute the commands above and your files will be in the directory **output/imag
 
 -----
 
+### Quick Start for XM530
+
+```
+make prepare
+make BOARD=unknown_unknown_xm530_openipc board-info
+make BOARD=unknown_unknown_xm530_openipc all
+```
+
+Execute the commands above and your files will be in the directory **output/images**
+
+-----
 ### Other notify strings
 
 ```
@@ -31,6 +42,7 @@ Execute the commands above and your files will be in the directory **output/imag
 # make fwprintenv-ng-{dirclean,rebuild}
 # make hisi_gpio_scanner-{dirclean,rebuild}
 # make hisilicon-osdrv4-{dirclean,rebuild}
+# make xiongmai-osdrv-xm530-{dirclean,rebuild}
 # make ipctool-{dirclean,rebuild}
 # make libevent-mini-{dirclean,rebuild}
 # make linux-{dirclean,rebuild}
