@@ -28,4 +28,13 @@ sf write 0x80007fc0 0x250000 ${filesize}
 reset
 ```
 
+-----
+
+### Load kernel modules
+
+```
+cd /lib/modules/3.10.103\+/xiongmai/
+/usr/bin/load_xiongmai
+```
+
 P.S. At the moment, video support is in development
