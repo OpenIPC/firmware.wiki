@@ -62,7 +62,7 @@ chip:
   vendor: Xiongmai
   model: XM530
 ethernet:
-  mac: "00:12:41:xx:xx:x"
+  mac: "00:12:41:xx:xx:xx"
 rom:
   - type: nor
     block: 64K
