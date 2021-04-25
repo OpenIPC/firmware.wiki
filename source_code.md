@@ -8,7 +8,7 @@
 
 ### Quick build from sources
 
-Execute the commands above and your files will be in the **output/images** directory 
+Run the commands below for your board and your files will end up in the "output/images" directory
 
 **Hi3516Ev200**
 
