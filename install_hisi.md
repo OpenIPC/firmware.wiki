@@ -16,12 +16,12 @@ saveenv
 sf probe 0; sf lock 0
 
 mw.b 0x42000000 ff 1000000
-tftp 0x42000000 uImage
+tftp 0x42000000 uImage.hi351XevX00    <= Set you SoC
 sf erase 0x50000 0x200000
 sf write 0x42000000 0x50000 ${filesize}
 
 mw.b 0x42000000 ff 1000000
-tftp 0x42000000 rootfs.squashfs
+tftp 0x42000000 rootfs.squashfs.hi351XevX00    <= Set you SoC
 sf erase 0x250000 0x500000
 sf write 0x42000000 0x250000 ${filesize}
 
