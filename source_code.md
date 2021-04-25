@@ -14,7 +14,6 @@ Run the commands below for your board and your files will end up in the "output/
 
 ```
 make prepare
-make PLATFORM=hisilicon BOARD=unknown_unknown_hi3516ev200_openipc board-info
 make PLATFORM=hisilicon BOARD=unknown_unknown_hi3516ev200_openipc all
 ```
 
@@ -22,7 +21,6 @@ make PLATFORM=hisilicon BOARD=unknown_unknown_hi3516ev200_openipc all
 
 ```
 make prepare
-make PLATFORM=hisilicon BOARD=unknown_unknown_hi3516ev300_openipc board-info
 make PLATFORM=hisilicon BOARD=unknown_unknown_hi3516ev300_openipc all
 ```
 
@@ -30,7 +28,6 @@ make PLATFORM=hisilicon BOARD=unknown_unknown_hi3516ev300_openipc all
 
 ```
 make prepare
-make PLATFORM=hisilicon BOARD=unknown_unknown_hi3518ev300_openipc board-info
 make PLATFORM=hisilicon BOARD=unknown_unknown_hi3518ev300_openipc all
 ```
 
@@ -38,7 +35,6 @@ make PLATFORM=hisilicon BOARD=unknown_unknown_hi3518ev300_openipc all
 
 ```
 make prepare
-make PLATFORM=sigmastar BOARD=unknown_unknown_ssc335_openipc board-info
 make PLATFORM=sigmastar BOARD=unknown_unknown_ssc335_openipc all
 ```
 
@@ -46,7 +42,6 @@ make PLATFORM=sigmastar BOARD=unknown_unknown_ssc335_openipc all
 
 ```
 make prepare
-make PLATFORM=xiongmai BOARD=unknown_unknown_xm530_openipc board-info
 make PLATFORM=xiongmai BOARD=unknown_unknown_xm530_openipc all
 ```
 
@@ -71,8 +66,7 @@ make PLATFORM=xiongmai BOARD=unknown_unknown_xm530_openipc all
 # make linux-{dirclean,rebuild}
 # make majestic-{dirclean,rebuild}
 #
-# make BOARD=unknown_unknown_xm530_unknown board-info
-# make BOARD=unknown_unknown_xm530_unknown all
+# make BOARD=unknown_unknown_xm530_openipc board-info
 #
 # cd output ; make sdk
 #
