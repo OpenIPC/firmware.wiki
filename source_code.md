@@ -68,6 +68,8 @@ make PLATFORM=xiongmai BOARD=unknown_unknown_xm530_openipc all
 #
 # make BOARD=unknown_unknown_xm530_openipc board-info
 #
+# make LOADADDR=0x20008000 linux-{dirclean,rebuild}
+#
 # cd output ; make sdk
 #
 # tag="v21.04.10.3"
