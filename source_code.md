@@ -6,29 +6,44 @@
 
 -----
 
-### Quick Start for Hi3516Ev300
-
-```
-make prepare
-make BOARD=unknown_unknown_hi3516ev300_openipc board-info
-make BOARD=unknown_unknown_hi3516ev300_openipc all
-```
+### Quick build from sources
 
 Execute the commands above and your files will be in the directory **output/images**
 
------
-
-### Quick Start for XM530
+**Hi3516Ev200**
 
 ```
 make prepare
-make BOARD=unknown_unknown_xm530_openipc board-info
-make BOARD=unknown_unknown_xm530_openipc all
+make PLATFORM=hisilicon BOARD=unknown_unknown_hi3516ev200_openipc board-info
+make PLATFORM=hisilicon BOARD=unknown_unknown_hi3516ev200_openipc all
 ```
 
-Execute the commands above and your files will be in the directory **output/images**
+**Hi3516Ev300**
+
+```
+make prepare
+make PLATFORM=hisilicon BOARD=unknown_unknown_hi3516ev300_openipc board-info
+make PLATFORM=hisilicon BOARD=unknown_unknown_hi3516ev300_openipc all
+```
+
+**Hi3518Ev300**
+
+```
+make prepare
+make PLATFORM=hisilicon BOARD=unknown_unknown_hi3518ev300_openipc board-info
+make PLATFORM=hisilicon BOARD=unknown_unknown_hi3518ev300_openipc all
+```
+
+**XM530**
+
+```
+make prepare
+make PLATFORM=xiongmai BOARD=unknown_unknown_xm530_openipc board-info
+make PLATFORM=xiongmai BOARD=unknown_unknown_xm530_openipc all
+```
 
 -----
+
 ### Other notify strings
 
 ```
