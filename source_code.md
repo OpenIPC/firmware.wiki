@@ -34,7 +34,7 @@ make PLATFORM=hisilicon BOARD=unknown_unknown_hi3518ev300_openipc board-info
 make PLATFORM=hisilicon BOARD=unknown_unknown_hi3518ev300_openipc all
 ```
 
-**SSC335**
+**SSC335** (not ready yet)
 
 ```
 make prepare
