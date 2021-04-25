@@ -34,6 +34,14 @@ make PLATFORM=hisilicon BOARD=unknown_unknown_hi3518ev300_openipc board-info
 make PLATFORM=hisilicon BOARD=unknown_unknown_hi3518ev300_openipc all
 ```
 
+**SSC335**
+
+```
+make prepare
+make PLATFORM=sigmastar BOARD=unknown_unknown_ssc335_openipc board-info
+make PLATFORM=sigmastar BOARD=unknown_unknown_ssc335_openipc all
+```
+
 **XM530**
 
 ```
