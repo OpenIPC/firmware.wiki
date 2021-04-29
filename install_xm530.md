@@ -7,7 +7,7 @@ setenv bootargs 'mem=32M console=ttyAMA0,115200 panic=20 root=/dev/mtdblock3 roo
 setenv bootcmd 'sf probe 0; sf read 0x80007fc0 0x50000 0x200000; bootm 0x80007fc0'
 saveenv
 
-setenv soc xm5xx                 <= Set you SoC: xm530/xm550
+setenv soc xm5xx                 <= Set you SoC as xm530 or xm550
 setenv osmem 32M
 setenv totalmem 64M
 setenv ipaddr 192.168.1.10
