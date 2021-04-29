@@ -14,7 +14,7 @@ setenv ipaddr 192.168.1.10
 setenv serverip 192.168.1.254    <= Set you TFTP server IP
 saveenv
 
-sf probe 0; sf lock 0
+sf probe 0
 
 mw.b 0x42000000 ff 1000000
 tftp 0x42000000 uImage.${soc}
