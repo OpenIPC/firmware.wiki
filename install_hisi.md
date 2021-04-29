@@ -29,7 +29,7 @@ sf write 0x42000000 0x250000 ${filesize}
 reset
 ```
 
-P.S. Firmware tested with **imx307** and **sc335** sensors only
+P.S. Firmware tested with **imx307**, **sc335** and **sc2315e** (experimental) sensors only
 
 -----
 
