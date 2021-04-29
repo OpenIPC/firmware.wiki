@@ -9,7 +9,7 @@ saveenv
 
 setenv soc xm5xx                 <= Set you SoC as xm530 or xm550
 setenv osmem 32M
-setenv totalmem 64M
+setenv totalmem 64M              <= 64M for xm530 and 128M for xm550
 setenv ipaddr 192.168.1.10
 setenv serverip 192.168.1.254    <= Set you TFTP server IP
 saveenv
