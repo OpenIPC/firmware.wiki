@@ -13,36 +13,41 @@ Run the commands below for your board and your files will end up in the "output/
 **Hi3516Ev200**
 
 ```
+export PLATFORM=hisilicon 
 make prepare
-make PLATFORM=hisilicon BOARD=unknown_unknown_hi3516ev200_openipc all
+make BOARD=unknown_unknown_hi3516ev200_openipc all
 ```
 
 **Hi3516Ev300**
 
 ```
+export PLATFORM=hisilicon
 make prepare
-make PLATFORM=hisilicon BOARD=unknown_unknown_hi3516ev300_openipc all
+make BOARD=unknown_unknown_hi3516ev300_openipc all
 ```
 
 **Hi3518Ev300**
 
 ```
+export PLATFORM=hisilicon
 make prepare
-make PLATFORM=hisilicon BOARD=unknown_unknown_hi3518ev300_openipc all
+make BOARD=unknown_unknown_hi3518ev300_openipc all
 ```
 
 **SSC335**
 
 ```
+export PLATFORM=sigmastar
 make prepare
-make PLATFORM=sigmastar BOARD=unknown_unknown_ssc335_openipc all
+make BOARD=unknown_unknown_ssc335_openipc all
 ```
 
 **XM530**
 
 ```
+export PLATFORM=xiongmai
 make prepare
-make PLATFORM=xiongmai BOARD=unknown_unknown_xm530_openipc all
+make BOARD=unknown_unknown_xm530_openipc all
 ```
 
 -----
@@ -65,6 +70,7 @@ make PLATFORM=xiongmai BOARD=unknown_unknown_xm530_openipc all
 # make libevent-mini-{dirclean,rebuild}
 # make linux-{dirclean,rebuild}
 # make majestic-{dirclean,rebuild}
+# make node-exporter-{dirclean,rebuild}
 #
 # make BOARD=unknown_unknown_xm530_openipc board-info
 #
