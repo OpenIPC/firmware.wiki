@@ -13,18 +13,12 @@ setenv totalmem 64M              <= 64M for xm530 and 128M for xm550
 setenv ipaddr 192.168.1.10
 setenv serverip 192.168.1.254    <= Set you TFTP server IP
 saveenv
+```
 
-sf probe 0; sf lock 0
+```
+sf probe 0; mw.b 0x80007fc0 ff 1000000; tftp 0x80007fc0 uImage.${soc}; sf erase 0x50000 0x200000; sf write 0x80007fc0 0x50000 ${filesize}
 
-mw.b 0x80007fc0 ff 1000000
-tftp 0x80007fc0 uImage.${soc}
-sf erase 0x50000 0x200000
-sf write 0x80007fc0 0x50000 ${filesize}
-
-mw.b 0x80007fc0 ff 1000000
-tftp 0x80007fc0 rootfs.squashfs.${soc}
-sf erase 0x250000 0x500000
-sf write 0x80007fc0 0x250000 ${filesize}
+sf probe 0; mw.b 0x80007fc0 ff 1000000; tftp 0x80007fc0 rootfs.squashfs.${soc}; sf erase 0x250000 0x500000; sf write 0x80007fc0 0x250000 ${filesize}
 
 reset
 ```
