@@ -71,6 +71,7 @@ make BOARD=unknown_unknown_xm530_openipc all
 # make linux-{dirclean,rebuild}
 # make majestic-{dirclean,rebuild}
 # make node-exporter-{dirclean,rebuild}
+# make vtund-lite-{dirclean,rebuild}
 #
 # make BOARD=unknown_unknown_xm530_openipc board-info
 #
