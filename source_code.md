@@ -63,6 +63,7 @@ make BOARD=unknown_unknown_xm530_openipc all
 #
 # make busybox-{dirclean,rebuild}
 # make fwprintenv-ng-{dirclean,rebuild}
+# make gdbserver-lite-{dirclean,rebuild}
 # make hisi_gpio_scanner-{dirclean,rebuild}
 # make hisilicon-osdrv4-{dirclean,rebuild}
 # make xiongmai-osdrv-xm530-{dirclean,rebuild}
