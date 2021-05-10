@@ -21,7 +21,7 @@ run ur                           <= Flash rootfs
 reset                            <= Reboot device
 ```
 
-### Quick upgrade
+### Follow-up quick updates
 
 ```
 run uk; run ur; reset
