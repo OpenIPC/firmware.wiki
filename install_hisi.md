@@ -15,12 +15,16 @@ setenv totalmem 64M              <= 64M for hi3516ev200 or hi3518ev300 and 128M 
 setenv ipaddr 192.168.1.10
 setenv serverip 192.168.1.254    <= Set you TFTP server IP
 saveenv
+
+run uk                           <= Flash kernel
+run ur                           <= Flash rootfs
+reset                            <= Reboot device
 ```
 
+### Quick upgrade
+
 ```
-run uk
-run ur
-reset
+run uk; run ur; reset
 ```
 
 P.S. Firmware tested with **imx307**, **sc335** and **sc2315e** (experimental) sensors only
