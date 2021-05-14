@@ -1,4 +1,4 @@
-## For XM vendor boards ONLY with SoC XM530 !!!
+## For XM vendor boards ONLY with SoC XM530/XM550 !!!
 
 ### Initial device firmware update
 
