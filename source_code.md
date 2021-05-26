@@ -55,12 +55,17 @@ make BOARD=unknown_unknown_xm530_openipc all
 ### Other notify strings
 
 ```
-#
 # make help
 # make install-deps
 # make prepare
 # make list-configs
-#
+```
+
+```
+make br-busybox-{dirclean,rebuild}
+```
+
+```
 # cd output
 # make busybox-{dirclean,rebuild}
 # make bwm-ng-{dirclean,rebuild}
@@ -76,7 +81,9 @@ make BOARD=unknown_unknown_xm530_openipc all
 # make node-exporter-{dirclean,rebuild}
 # make vtund-lite-{dirclean,rebuild}
 # make sdk
-#
+```
+
+```
 # make BOARD=unknown_unknown_xm530_openipc board-info
 #
 # make LOADADDR=0x20008000 linux-{dirclean,rebuild}
