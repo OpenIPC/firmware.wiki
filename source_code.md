@@ -61,6 +61,7 @@ make BOARD=unknown_unknown_xm530_openipc all
 # make prepare
 # make list-configs
 #
+# cd output
 # make busybox-{dirclean,rebuild}
 # make bwm-ng-{dirclean,rebuild}
 # make fwprintenv-ng-{dirclean,rebuild}
@@ -79,7 +80,7 @@ make BOARD=unknown_unknown_xm530_openipc all
 #
 # make LOADADDR=0x20008000 linux-{dirclean,rebuild}
 #
-# cd output ; make sdk
+# make sdk
 #
 # tag="v21.04.10.3"
 #
