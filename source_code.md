@@ -75,12 +75,11 @@ make BOARD=unknown_unknown_xm530_openipc all
 # make majestic-{dirclean,rebuild}
 # make node-exporter-{dirclean,rebuild}
 # make vtund-lite-{dirclean,rebuild}
+# make sdk
 #
 # make BOARD=unknown_unknown_xm530_openipc board-info
 #
 # make LOADADDR=0x20008000 linux-{dirclean,rebuild}
-#
-# make sdk
 #
 # tag="v21.04.10.3"
 #
