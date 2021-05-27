@@ -62,10 +62,12 @@ make BOARD=unknown_unknown_xm530_openipc all
 ```
 
 ```
+# Example run it on root folder
 make br-busybox-{dirclean,rebuild}
 ```
 
 ```
+# Example run it on output folder
 # cd output
 # make busybox-{dirclean,rebuild}
 # make bwm-ng-{dirclean,rebuild}
