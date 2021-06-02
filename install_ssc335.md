@@ -28,3 +28,7 @@ reset                            <= Reboot device
 ```
 run uk; run ur; reset
 ```
+
+### Notes
+
+After the first flash firmware of the device, please run the **firstboot** command to format the jffs2 partition of the settings.
