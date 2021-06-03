@@ -8,6 +8,11 @@
 
 ### Quick build from sources
 
+```
+sudo apt-get update -y ; apt-get install -y bc build-essential git unzip
+git clone --depth=1 https://github.com/OpenIPC/openipc-2.1.git
+```
+
 Run the commands below for your board and your files will end up in the "output/images" directory
 
 **Hi3516Ev200**
