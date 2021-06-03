@@ -8,6 +8,8 @@
 
 ### Quick build from sources
 
+Install some packages to system and clone OpenIPC repo
+
 ```
 sudo apt-get update -y ; apt-get install -y bc build-essential git unzip
 git clone --depth=1 https://github.com/OpenIPC/openipc-2.1.git
