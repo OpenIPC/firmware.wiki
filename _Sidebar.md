@@ -13,7 +13,7 @@
   * [Source code](source_code)
 * Installation
   * [Hisilicon based borads](install_hisi)
-  * [SSC335 based boards](install_ssc335)
+  * [Sigmastar based boards](install_ssc335)
   * XM510 based boards
   * [XM530 based boards](install_xm530)
 * Development
