@@ -12,6 +12,7 @@ setenv ur 'sf probe 0; mw.b 0x21000000 ff 1000000; tftp 0x21000000 rootfs.squash
 saveenv
 
 setenv soc ssc335                <= Set you SoC
+setenv sensor auto
 setenv osmem 32M
 setenv totalmem 64M              <= 64M for ssc335
 setenv ipaddr 192.168.1.10
