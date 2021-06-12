@@ -1,4 +1,8 @@
 
+
+
+## Compile SRT lib
+
 ```
 mkdir -p /tmp/openipc_experiments
 cd /tmp/openipc_experiments
@@ -6,8 +10,21 @@ git clone --depth 1 https://github.com/Haivision/srt
 cd srt
 ./configure
 make
-# make install 
 ```
+
+## Compile FDK-AAC lib
+
+```
+mkdir -p /tmp/openipc_experiments
+cd /tmp/openipc_experiments
+git clone --depth 1 https://github.com/mstorsjo/fdk-aac fdk-aac   
+cd fdk-aac  
+autoreconf -fiv  
+./configure  
+make   
+```
+
+## Compile FFMPEG
 
 ```
 mkdir -p /tmp/openipc_experiments
