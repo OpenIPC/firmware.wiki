@@ -1,40 +1,5 @@
 
 
-
-## Compile SRT lib
-
-```
-mkdir -p /tmp/openipc_experiments
-cd /tmp/openipc_experiments
-git clone --depth 1 https://github.com/Haivision/srt
-cd srt
-./configure
-make
-```
-
-## Compile FDK-AAC lib
-
-```
-mkdir -p /tmp/openipc_experiments
-cd /tmp/openipc_experiments
-git clone --depth 1 https://github.com/mstorsjo/fdk-aac fdk-aac   
-cd fdk-aac  
-autoreconf -fiv  
-./configure  
-make   
-```
-
-## Compile FFMPEG
-
-```
-mkdir -p /tmp/openipc_experiments
-cd /tmp/openipc_experiments
-git clone --depth 1 https://github.com/FFmpeg/FFmpeg.git ffmpeg
-cd ffmpeg
-./configure --extra-ldflags="-latomic" --arch=armel --target-os=linux --enable-gpl --enable-libmp3lame --enable-libfdk-aac --enable-libfreetype --enable-libx264 --enable-libx265  --enable-omx --enable-omx-rpi --enable-nonfree --enable-mmal --enable-libsrt  
-make  
-```
-
 ## Some FFMPEG + SRT examples
 
 ```
