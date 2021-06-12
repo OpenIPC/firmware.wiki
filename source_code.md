@@ -74,7 +74,7 @@ make BOARD=unknown_unknown_xm530_openipc all
 #
 make br-busybox-{dirclean,rebuild}
 #
-make rootfs-tar {dirclean,rebuild}
+PLATFORM=name make br-rootfs-tar {dirclean,rebuild}
 ```
 
 ```
