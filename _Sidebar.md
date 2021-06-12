@@ -8,6 +8,7 @@
   * [Majestic streamer](majestic_streamer)
   * [System features](system_features)
   * [GPIO_settings](gpio_settings)
+  * [Experiments with SRT](experiments_srt)
 * Firmware
   * Ready from [GitHub](https://github.com/OpenIPC/openipc-2.1/releases) & [Telegram](https://t.me/s/openipc_dev)
   * [Source code](source_code)
