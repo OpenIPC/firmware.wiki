@@ -24,22 +24,8 @@ ffplay 'srt://172.17.32.18:12345'
 
 
 ```
-libavutil/avconfig.h is unchanged
-libavfilter/filter_list.c is unchanged
-libavcodec/codec_list.c is unchanged
-libavcodec/parser_list.c is unchanged
-libavcodec/bsf_list.c is unchanged
-libavformat/demuxer_list.c is unchanged
-libavformat/muxer_list.c is unchanged
-libavdevice/indev_list.c is unchanged
-libavdevice/outdev_list.c is unchanged
-libavformat/protocol_list.c is unchanged
-ffbuild/config.sh is unchanged
-
 ./configure \
-    --enable-cross-compile --cross-prefix=${CROSS} --arch=arm --target-os=linux \
-    --disable-iconv --disable-debug --enable-small \
-    --disable-armv6 --disable-armv6t2 --disable-neon --disable-vfp \
+    --target-os=linux --disable-iconv --disable-debug --enable-small \
     --disable-ffprobe \
     --disable-swresample \
     --disable-avdevice \
