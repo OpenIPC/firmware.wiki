@@ -18,6 +18,8 @@ cd ffmpeg
 make  
 ```
 
+## Some FFMPEG + SRT examples
+
 ```
 # Transmitter, capture desktop
 ffmpeg -video_size 1920x1080 -framerate 25 -f x11grab -i :0.0 -f mpegts 'srt://172.17.32.18:12345'
@@ -36,5 +38,4 @@ ffmpeg -fflags nobuffer -i 'rtsp://172.19.32.179:554/stream=0' -c copy -f mpegts
 
 # Receiver, untested
 ffplay 'srt://172.17.32.18:12345'
-
 ```
