@@ -3,12 +3,12 @@
 # Navigation Menu
 
 * Introduction
+  * [Supported platforms](supported_platforms)
   * [Supported devices](supported_devices)
 * Components
   * [Majestic streamer](majestic_streamer)
   * [System features](system_features)
   * [GPIO_settings](gpio_settings)
-  * [Experiments with FFMPEG](experiments_ffmpeg)
 * Firmware
   * Ready from [GitHub](https://github.com/OpenIPC/openipc-2.1/releases) & [Telegram](https://t.me/s/openipc_dev)
   * [Source code](source_code)
@@ -18,7 +18,7 @@
   * XM510 based boards
   * [XM530 based boards](install_xm530)
 * Development
-  * [Supported platforms](supported_platforms)
+  [FFMPEG usage](ffmpeg_usage)
 * Contacts
   * [Bug reports](https://github.com/OpenIPC/openipc-v2.1/issues)
 
