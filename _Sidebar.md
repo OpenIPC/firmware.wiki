@@ -18,7 +18,7 @@
   * XM510 based boards
   * [XM530 based boards](install_xm530)
 * Development
-  * [FFMPEG usage](ffmpeg_usage)
+  * [FFMPEG usage](dev_ffmpeg_usage)
 * Contacts
   * [Bug reports](https://github.com/OpenIPC/openipc-v2.1/issues)
 
