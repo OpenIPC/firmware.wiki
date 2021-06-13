@@ -13,4 +13,6 @@
 
 -----
 
-* [Hisilicon sensors](https://github.com/OpenIPC/openipc-2.1/tree/master/br-ext-chip-hisilicon/package/hisilicon-osdrv4/files/sensor)
+### Sensor drivers and configs
+
+* [Hisilicon](https://github.com/OpenIPC/openipc-2.1/tree/master/br-ext-chip-hisilicon/package/hisilicon-osdrv4/files/sensor)
