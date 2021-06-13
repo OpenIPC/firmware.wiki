@@ -5,16 +5,15 @@
 ```
 # Copy from file to file
 ./ffmpeg -re -i z_input.mp4 -c copy z_output.mp4
-#
+
 # Grab from RTSP to file
 ./ffmpeg -re -i 'rtsp://172.19.32.179:554/stream=0' -c copy z_output.mp4
-#
+
 # Grab from SRT to file
-/ffmpeg -re -i 'srt://172.19.32.189:12345?pkt_size=1316' -c copy z_output.mp4
-#
+./ffmpeg -re -i 'srt://172.19.32.189:12345?pkt_size=1316' -c copy z_output.mp4
+
 # Grab from RTSP to MP4
 ./ffmpeg -re -i 'rtsp://172.19.32.179:554/stream=0' -c copy -listen 1 -seekable 1 -multiple_requests 1 -f mp4 http://localhost:8090
-
 
 
 # Stream with capture desktop
@@ -34,6 +33,7 @@
 
 # Stream slow latency from ipcam with majestic
 ./ffmpeg -fflags nobuffer -i 'rtsp://172.19.32.179:554/stream=0' -c copy -f mpegts 'srt://172.17.32.18:12345?mode=caller&transtype=live&latency=100'  
+
 
 # Receiver, untested
 ffplay 'srt://172.17.32.18:12345'
