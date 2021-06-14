@@ -17,7 +17,7 @@ setenv uk 'sf probe 0; mw.b 0x42000000 ff 1000000; tftp 0x42000000 uImage.${soc}
 setenv ur 'sf probe 0; mw.b 0x42000000 ff 1000000; tftp 0x42000000 rootfs.squashfs.${soc}; sf erase 0x250000 0x500000; sf write 0x42000000 0x250000 ${filesize}'
 saveenv
 
-setenv soc hi351xxxxxxx          <= Set you SoC as hi3516ev200 or hi3516ev300 or hi35183v300
+setenv soc hi351xxxxxxx          <= Set you SoC as hi3516ev200 or hi3516ev300 or hi3518ev300
 setenv osmem 32M
 setenv totalmem 64M              <= 64M for hi3516ev200 or hi3518ev300 and 128M for hi3516ev300
 setenv ipaddr 192.168.1.10
