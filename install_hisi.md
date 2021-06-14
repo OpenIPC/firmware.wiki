@@ -6,7 +6,7 @@ Please read this [info](https://github.com/OpenIPC/openipc-2.1/wiki/supported_de
 
 -----
 
-### Initial device firmware flashing
+### Initial device firmware updates
 
 ```
 #
