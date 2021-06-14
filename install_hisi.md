@@ -29,7 +29,7 @@ reset                            <= Reboot device
 run uk; run ur; reset
 ```
 
-P.S. Firmware tested with **imx307**, **sc335** and **sc2315e** (experimental) sensors only
+Please see also this [info](https://github.com/OpenIPC/openipc-2.1/wiki/supported_devices) about supported sensors.
 
 -----
 
