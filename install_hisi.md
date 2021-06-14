@@ -1,5 +1,11 @@
 ## For XM boards ONLY with SoC Hi35{16Ev200,16Ev300,18Ev300} !!!
 
+### Supported sensors
+
+Please read this [info](https://github.com/OpenIPC/openipc-2.1/wiki/supported_devices).
+
+-----
+
 ### Initial device firmware update
 
 ```
@@ -28,8 +34,6 @@ reset                            <= Reboot device
 ```
 run uk; run ur; reset
 ```
-
-Please see also this [info](https://github.com/OpenIPC/openipc-2.1/wiki/supported_devices) about supported sensors.
 
 -----
 
