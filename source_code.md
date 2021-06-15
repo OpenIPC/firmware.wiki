@@ -73,6 +73,7 @@ make BOARD=unknown_unknown_xm530_openipc all
 # Example run it on project root folder
 #
 make br-busybox-{dirclean,rebuild}
+make br-libyaml-{dirclean,rebuild}
 #
 PLATFORM=name make br-rootfs-tar rebuild
 ```
