@@ -1,4 +1,4 @@
-## For Anjoy/Gospell/Uniview boards ONLY with SoC SSC335 !!!
+## For Anjoy/Brovotech/Gospell/Uniview boards ONLY with SoC SSC335 !!!
 
 ### Initial device firmware update
 
