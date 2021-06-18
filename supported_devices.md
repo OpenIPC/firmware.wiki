@@ -3,8 +3,16 @@
 ### Processors
 
 * Hisilicon
+  * hi3516ev200
+  * hi3516ev300
+  * hi3518ev300
+
 * Sigmastar
+  * ssc335
+
 * XiongMai
+  * xm530
+  * xm550
 
 -----
 
