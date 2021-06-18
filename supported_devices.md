@@ -7,10 +7,10 @@
   * **hi3516ev300** - fully ready for use :100: :ok:
   * **hi3518ev300** - ready to use but need more usage reports :+1: 
 
-* [SigmaStar](http://www.sigmastarsemi.com/index.php)
+* [**SigmaStar**](http://www.sigmastarsemi.com/index.php)
   * **ssc335** - final stage of development :eye: 
 
-* [Xiongmai](http://www.xiongmaitech.com/en/)
+* [**Xiongmai**](http://www.xiongmaitech.com/en/)
   * **xm530** - experimental stage of development :office_worker: 
   * **xm550** - experimental stage of development :office_worker:
 
