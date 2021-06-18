@@ -3,7 +3,6 @@
 # Navigation Menu
 
 * Introduction
-  * [Supported platforms](supported_platforms)
   * [Supported devices](supported_devices)
 * Components
   * [Majestic streamer](majestic_streamer)
