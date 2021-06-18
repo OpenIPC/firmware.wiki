@@ -3,16 +3,16 @@
 ### Processors
 
 * Hisilicon
-  * hi3516ev200 - fully ready for use
-  * hi3516ev300 - fully ready for use
-  * hi3518ev300 - ready to use but need more usage reports
+  * hi3516ev200 - fully ready for use :100: :ok:
+  * hi3516ev300 - fully ready for use :100: :ok:
+  * hi3518ev300 - ready to use but need more usage reports :+1: 
 
 * Sigmastar
-  * ssc335 - final stage of development
+  * ssc335 - final stage of development :eye: 
 
 * XiongMai
-  * xm530 - experimental stage of development
-  * xm550 - experimental stage of development
+  * xm530 - experimental stage of development :office_worker: 
+  * xm550 - experimental stage of development :office_worker:
 
 -----
 
