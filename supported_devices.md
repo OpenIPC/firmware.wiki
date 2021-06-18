@@ -14,6 +14,10 @@
   * **xm530** - experimental stage of development :office_worker: 
   * **xm550** - experimental stage of development :office_worker:
 
+**In the future, support is planned:**
+* Anyka
+* Fullhan
+
 -----
 
 ### Vendors
