@@ -2,15 +2,15 @@
 
 ### Processors
 
-* [**HiSilicon**](http://www.hisilicon.com/en/)
+* [**HiSilicon**](http://www.hisilicon.com/en/) (see code in [br-ext-chip-hisilicon](https://github.com/OpenIPC/openipc-2.1/tree/master/br-ext-chip-hisilicon))
   * **hi3516ev200** - fully ready for use :100: :ok:
   * **hi3516ev300** - fully ready for use :100: :ok:
   * **hi3518ev300** - ready to use but need more usage reports :+1: 
 
-* [**SigmaStar**](http://www.sigmastarsemi.com/index.php)
+* [**SigmaStar**](http://www.sigmastarsemi.com/index.php) (see code in [br-ext-chip-sigmastar](https://github.com/OpenIPC/openipc-2.1/tree/master/br-ext-chip-sigmastar))
   * **ssc335** - final stage of development :eye: 
 
-* [**Xiongmai**](http://www.xiongmaitech.com/en/)
+* [**Xiongmai**](http://www.xiongmaitech.com/en/)  (see code in [br-ext-chip-xiongmai](https://github.com/OpenIPC/openipc-2.1/tree/master/br-ext-chip-xiongmai))
   * **xm530** - experimental stage of development :office_worker: 
   * **xm550** - experimental stage of development :office_worker:
 
