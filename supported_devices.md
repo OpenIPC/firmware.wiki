@@ -1,5 +1,13 @@
 ## Supported devices
 
+### Processors
+
+* Hisilicon
+* Sigmastar
+* XiongMai
+
+-----
+
 ### Vendors
 
 * XiongMai
