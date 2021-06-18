@@ -5,7 +5,8 @@
 * [**HiSilicon**](http://www.hisilicon.com/en/) (see code in [br-ext-chip-hisilicon](https://github.com/OpenIPC/openipc-2.1/tree/master/br-ext-chip-hisilicon))
   * **hi3516ev200** - fully ready for use :100: :ok:
   * **hi3516ev300** - fully ready for use :100: :ok:
-  * **hi3518ev300** - ready to use but need more usage reports :+1: 
+  * **hi3518ev300** - ready to use but need more usage reports :+1:
+  * we are also porting other processors from our [old project](https://openipc.org/firmware/#flashing-new-firmware)
 
 * [**SigmaStar**](http://www.sigmastarsemi.com/index.php) (see code in [br-ext-chip-sigmastar](https://github.com/OpenIPC/openipc-2.1/tree/master/br-ext-chip-sigmastar))
   * **ssc335** - final stage of development :eye: 
@@ -14,9 +15,13 @@
   * **xm530** - experimental stage of development :office_worker: 
   * **xm550** - experimental stage of development :office_worker:
 
-**In the future, support is planned:**
+**In the future, support processors is planned:**
 * Anyka
 * Fullhan
+* Goke
+* Grainmedia
+* Ingenic
+* and others...
 
 -----
 
