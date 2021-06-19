@@ -72,28 +72,27 @@ make BOARD=unknown_unknown_xm530_openipc all
 ```
 # Example run it on project root folder
 #
-PLATFORM=name       make br-busybox-{dirclean,rebuild}
-#
-PLATFORM=sigmastar  make br-libyaml-{dirclean,rebuild}
-PLATFORM=sigmastar make br-sigmastar-osdrv-ssc335-{dirclean,rebuild}
-#
 PLATFORM=name       make br-linux-{dirclean,rebuild}
 PLATFORM=name       make br-rootfs-tar rebuild
+#
+PLATFORM=name       make br-busybox-{dirclean,rebuild}
+PLATFORM=name       make br-fwprintenv-ng-{dirclean,rebuild}
+PLATFORM=name       make br-libyaml-{dirclean,rebuild}
+#
+PLATFORM=hisilicon  make br-hisi_gpio_scanner-{dirclean,rebuild}
+PLATFORM=hisilicon  make br-hisilicon-osdrv4-{dirclean,rebuild}
+#
+PLATFORM=sigmastar  make br-sigmastar-osdrv-ssc335-{dirclean,rebuild}
 ```
 
 ```
 # Example run it on output folder
 # cd output
-# make busybox-{dirclean,rebuild}
 # make bwm-ng-{dirclean,rebuild}
-# make fwprintenv-ng-{dirclean,rebuild}
 # make gdbserver-lite-{dirclean,rebuild}
-# make hisi_gpio_scanner-{dirclean,rebuild}
-# make hisilicon-osdrv4-{dirclean,rebuild}
 # make xiongmai-osdrv-xm530-{dirclean,rebuild}
 # make ipctool-{dirclean,rebuild}
 # make libevent-mini-{dirclean,rebuild}
-# make linux-{dirclean,rebuild}
 # make majestic-{dirclean,rebuild}
 # make node-exporter-{dirclean,rebuild}
 # make vtund-lite-{dirclean,rebuild}
