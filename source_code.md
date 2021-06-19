@@ -77,6 +77,7 @@ PLATFORM=name       make br-busybox-{dirclean,rebuild}
 PLATFORM=sigmastar  make br-libyaml-{dirclean,rebuild}
 PLATFORM=sigmastar make br-sigmastar-osdrv-ssc335-{dirclean,rebuild}
 #
+PLATFORM=name       make br-linux-{dirclean,rebuild}
 PLATFORM=name       make br-rootfs-tar rebuild
 ```
 
