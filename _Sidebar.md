@@ -6,6 +6,7 @@
   * [Supported devices](supported_devices)
 * Components
   * [Majestic streamer](majestic_streamer)
+  * [Example ipctool](example_ipctool)
   * [System features](system_features)
   * [GPIO_settings](gpio_settings)
 * Firmware
