@@ -2,6 +2,10 @@
 
 ### Processors
 
+* [**Fillhan**](http://www.sigmastarsemi.com/index.php) (see code in [br-ext-chip-fullhan](https://github.com/OpenIPC/openipc-2.1/tree/master/br-ext-chip-fullhan))
+  * **fh8852** - start of development
+  * **fh8856** - start of development
+
 * [**HiSilicon**](http://www.hisilicon.com/en/) (see code in [br-ext-chip-hisilicon](https://github.com/OpenIPC/openipc-2.1/tree/master/br-ext-chip-hisilicon))
   * **hi3516ev200** - fully ready for use :100: :ok:
   * **hi3516ev300** - fully ready for use :100: :ok:
@@ -17,7 +21,6 @@
 
 **In the future, support processors is planned:**
 * Anyka
-* Fullhan
 * Goke
 * Grainmedia
 * Ingenic
