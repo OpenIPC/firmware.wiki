@@ -2,7 +2,7 @@
 
 ### Processors
 
-* [**Fillhan**](http://www.sigmastarsemi.com/index.php) (see code in [br-ext-chip-fullhan](https://github.com/OpenIPC/openipc-2.1/tree/master/br-ext-chip-fullhan))
+* [**Fullhan**](http://www.sigmastarsemi.com/index.php) (see code in [br-ext-chip-fullhan](https://github.com/OpenIPC/openipc-2.1/tree/master/br-ext-chip-fullhan))
   * **fh8852** - start of development
   * **fh8856** - start of development
 
