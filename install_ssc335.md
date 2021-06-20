@@ -7,8 +7,8 @@
 
 setenv bootargs 'mem=${osmem:-32M} console=ttyS0,115200 panic=20 root=/dev/mtdblock3 rootfstype=squashfs init=/init LX_MEM=0x3fe0000 mma_heap=mma_heap_name0,miu=0,sz=0x1C00000 mma_memblock_remove=1 mtdparts=NOR_FLASH:256k(boot),64k(tech),2048k(kernel),5120k(rootfs),-(rootfs_data)'
 setenv bootcmd 'setenv setargs setenv bootargs ${bootargs}; run setargs; sf probe 0; sf read 0x21000000 0x50000 0x200000; bootm 0x21000000'
-setenv uk 'sf probe 0; mw.b 0x21000000 ff 1000000; tftp 0x21000000 uImage.${soc}; sf erase 0x50000 0x200000; sf write 0x21000000 0x50000 ${filesize}'
-setenv ur 'sf probe 0; mw.b 0x21000000 ff 1000000; tftp 0x21000000 rootfs.squashfs.${soc}; sf erase 0x250000 0x500000; sf write 0x21000000 0x250000 ${filesize}'
+setenv uk 'mw.b 0x21000000 ff 1000000; tftp 0x21000000 uImage.${soc} && sf probe 0; sf erase 0x50000 0x200000; sf write 0x21000000 0x50000 ${filesize}'
+setenv ur 'mw.b 0x21000000 ff 1000000; tftp 0x21000000 rootfs.squashfs.${soc} && sf probe 0; sf erase 0x250000 0x500000; sf write 0x21000000 0x250000 ${filesize}'
 saveenv
 
 setenv soc ssc335                <= Set you SoC
@@ -19,9 +19,7 @@ setenv ipaddr 192.168.1.10
 setenv serverip 192.168.1.254    <= Set you TFTP server IP
 saveenv
 
-run uk                           <= Flash kernel
-run ur                           <= Flash rootfs
-reset                            <= Reboot device
+run uk; run ur; reset            <= Flash kernel, rootfs and reboot device
 ```
 
 ### Follow-up quick updates
