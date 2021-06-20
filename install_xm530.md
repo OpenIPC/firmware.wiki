@@ -21,13 +21,6 @@ saveenv
 run uk; run ur; reset            <= Flash kernel, rootfs and reboot device
 ```
 
-```
-sf probe 0; mw.b 0x80007fc0 ff 1000000; tftp 0x80007fc0 uImage.${soc}; sf erase 0x50000 0x200000; sf write 0x80007fc0 0x50000 ${filesize}
-#
-sf probe 0; mw.b 0x80007fc0 ff 1000000; tftp 0x80007fc0 rootfs.squashfs.${soc}; sf erase 0x250000 0x500000; sf write 0x80007fc0 0x250000 ${filesize}
-#
-reset
-```
 ### Follow-up quick updates
 
 ```
