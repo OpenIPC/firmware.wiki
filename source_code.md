@@ -77,6 +77,7 @@ PLATFORM=name       make br-rootfs-tar rebuild
 #
 PLATFORM=name       make br-busybox-{dirclean,rebuild}
 PLATFORM=name       make br-fwprintenv-ng-{dirclean,rebuild}
+PLATFORM=name       make br-gesftpserver-{dirclean,rebuild}
 PLATFORM=name       make br-libyaml-{dirclean,rebuild}
 #
 PLATFORM=hisilicon  make br-hisi_gpio_scanner-{dirclean,rebuild}
