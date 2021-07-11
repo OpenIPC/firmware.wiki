@@ -12,7 +12,7 @@ setenv ur 'mw.b 0x21000000 ff 1000000; tftpboot 0x21000000 rootfs.squashfs.${soc
 saveenv
 
 setenv soc ssc335                <= Set you SoC
-setenv sensor auto
+setenv sensor none               <= Set you sensor - gc2053, imx307, sc3335
 setenv osmem 32M
 setenv totalmem 64M              <= 64M for ssc335
 setenv ipaddr 192.168.1.10
