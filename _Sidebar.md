@@ -1,4 +1,4 @@
-![OpenIPC logo](https://openipc.org/img/logo_openipc.png "OpenIPC logo")
+![OpenIPC logo](https://openipc.org/imgages/logo_openipc.png "OpenIPC logo")
 
 # Navigation Menu
 
