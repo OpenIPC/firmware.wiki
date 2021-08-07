@@ -52,18 +52,3 @@ PLATFORM=xiongmai   make br-xiongmai-osdrv-xm530-{dirclean,rebuild}
 # cd output
 # make sdk
 ```
-
-```
-# make BOARD=unknown_unknown_xm530_openipc board-info
-#
-# make LOADADDR=0x20008000 linux-{dirclean,rebuild}
-#
-# tag="v21.04.10.3"
-#
-# git pull
-# git push
-# git tag ${tag} -m "Jump to ${tag}"
-# git push origin --tags
-# git push --follow-tags
-#
-```
