@@ -18,7 +18,7 @@ cd output ; make sdk
 # Example run it on project root folder
 #
 PLATFORM=name       make br-linux-{dirclean,rebuild}
-PLATFORM=name       make br-rootfs-tar rebuild
+PLATFORM=name       make br-rootfs-{squashfs,tar}
 #
 PLATFORM=name       make br-busybox-{dirclean,rebuild}
 PLATFORM=name       make br-bwm-ng-{dirclean,rebuild}
@@ -33,7 +33,7 @@ PLATFORM=name       make br-vtund-openipc-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-hisi_gpio_scanner-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-hisilicon-osdrv-hi3516ev300-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-lame-openipc-{dirclean,rebuild}
-PLATFORM=hisilicon  make br-libevent-openipc-{dirclean,rebuild}         Version !
+PLATFORM=hisilicon  make br-libevent-openipc-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-libogg-openipc-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-majestic-hi3516ev300-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-mbedtls-openipc-{dirclean,rebuild}
