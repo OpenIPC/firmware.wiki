@@ -7,10 +7,11 @@ Some of the information has been transferred here - [https://openipc.org/firmwar
 ### Other notify strings
 
 ```
-# make help
-# make install-deps
-# make prepare
-# make list-configs
+make help
+make install-deps
+make prepare
+make list-configs
+cd output ; make sdk
 ```
 
 ```
@@ -25,7 +26,6 @@ PLATFORM=name       make br-fwprintenv-openipc-{dirclean,rebuild}
 PLATFORM=name       make br-gdbserver-lite-{dirclean,rebuild}
 PLATFORM=name       make br-gesftpserver-{dirclean,rebuild}
 PLATFORM=name       make br-ipctool-{dirclean,rebuild}
-
 PLATFORM=name       make br-libyaml-{dirclean,rebuild}
 PLATFORM=name       make br-node-exporter-{dirclean,rebuild}
 PLATFORM=name       make br-vtund-openipc-{dirclean,rebuild}
@@ -47,8 +47,3 @@ PLATFORM=sigmastar  make br-sigmastar-osdrv-ssc335-{dirclean,rebuild}
 PLATFORM=xiongmai   make br-xiongmai-osdrv-xm530-{dirclean,rebuild}
 ```
 
-```
-# Example run it on output folder
-# cd output
-# make sdk
-```
