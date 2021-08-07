@@ -21,9 +21,7 @@
 
 **In the future, support processors is planned:**
 * Anyka
-* Goke
 * Grainmedia
-* Ingenic
 * and others...
 
 -----
