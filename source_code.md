@@ -33,11 +33,13 @@ PLATFORM=name       make br-vtund-openipc-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-hisi_gpio_scanner-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-hisilicon-osdrv-hi3516ev300-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-lame-openipc-{dirclean,rebuild}
+PLATFORM=hisilicon  make br-libcurl-openipc-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-libevent-openipc-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-libogg-openipc-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-majestic-hi3516ev300-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-mbedtls-openipc-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-opus-openipc-{dirclean,rebuild}
+PLATFORM=hisilicon  make br-uacme-openipc-{dirclean,rebuild}
 #
 PLATFORM=sigmastar  make br-libhv-openipc-{dirclean,rebuild}
 PLATFORM=sigmastar  make br-libsrt-openipc-{dirclean,rebuild}
