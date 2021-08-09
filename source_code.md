@@ -30,6 +30,7 @@ PLATFORM=name       make br-libyaml-{dirclean,rebuild}
 PLATFORM=name       make br-node-exporter-{dirclean,rebuild}
 PLATFORM=name       make br-vtund-openipc-{dirclean,rebuild}
 #
+PLATFORM=hisilicon  make br-fdk-aac-openipc-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-hisi_gpio_scanner-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-hisilicon-osdrv-hi3516ev300-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-lame-openipc-{dirclean,rebuild}
