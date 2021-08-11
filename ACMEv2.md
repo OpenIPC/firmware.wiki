@@ -1,15 +1,17 @@
-# How to get HTTPS certificates for your camera
+# How to setup HTTPS certificates on your camera
+
+Make sure your camera is accessible from the Internet and both 80 (HTTP) and 443 (HTTPS) ports are redirected on your router to the camera. 
 
 Create an ACME account:
 
 ```console
-$ uacme -v new
+$ uacme -y -v new
 ```
 
 then issue a certificate for your domain by doing
 
 ```console
-$ uacme -v -h /usr/share/uacme/uacme.sh issue www.your.domain.com
+$ uacme -y -v -h /usr/share/uacme/uacme.sh issue www.your.domain.com
 ```
 
 If everything goes well uacme asks you to set up a challenge, for example
