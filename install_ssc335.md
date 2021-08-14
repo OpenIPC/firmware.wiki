@@ -11,7 +11,7 @@ setenv uk 'mw.b 0x21000000 ff 1000000; tftpboot 0x21000000 uImage.${soc}; sf pro
 setenv ur 'mw.b 0x21000000 ff 1000000; tftpboot 0x21000000 rootfs.squashfs.${soc}; sf probe 0; sf erase 0x250000 0x500000; sf write 0x21000000 0x250000 ${filesize}'
 saveenv
 
-setenv soc ssc335                <= Set you SoC
+setenv soc ssc335                <= Set you SoC - ssc325, ssc335, ssc337
 setenv sensor none               <= Set you sensor - gc2053, imx307, sc3335
 setenv osmem 32M
 setenv totalmem 64M              <= 64M for ssc335
