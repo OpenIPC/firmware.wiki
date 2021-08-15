@@ -4,20 +4,21 @@
 
 * Introduction
   * [Supported devices](supported_devices)
-* Components
-  * [Majestic streamer](majestic_streamer)
-  * [Example ipctool](example_ipctool)
-  * [System features](system_features)
-  * [GPIO_settings](gpio_settings)
-  * [ACMEv2](ACMEv2)
-* Firmware
-  * Ready from [GitHub](https://github.com/OpenIPC/openipc-2.1/releases) & [Telegram](https://t.me/s/openipc_dev)
-  * [Source code](source_code)
 * Installation
-  * [Hisilicon based borads](install_hisi)
-  * [Sigmastar based boards](install_ssc335)
+  * [HiSilicon based borads](install_hisi)
+  * [SigmaStar based boards](install_ssc335)
   * XM510 based boards
   * [XM530 based boards](install_xm530)
+* Usage
+  * [System features](system_features)
+  * [Majestic streamer](majestic_streamer)
+  * [Memory tuning](memory_tuning)
+  * [Using ipctool](example_ipctool)
+  * [GPIO settings](gpio_settings)
+  * [ACMEv2](ACMEv2)
+* Firmware
+  * Ready-to-use from [GitHub](https://github.com/OpenIPC/openipc-2.1/releases) & [Telegram](https://t.me/s/openipc_dev)
+  * [Source code](source_code)
 * Development
   * [FFMPEG usage](dev_ffmpeg_usage)
 * Contacts
