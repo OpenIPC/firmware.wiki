@@ -12,6 +12,7 @@
 * Usage
   * [System features](system_features)
   * [Majestic streamer](majestic_streamer)
+  * [Image quality tuning](image_quality_tuning)
   * [Memory tuning](memory_tuning)
   * [Using ipctool](example_ipctool)
   * [GPIO settings](gpio_settings)
