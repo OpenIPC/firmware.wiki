@@ -24,7 +24,7 @@
 
 * Upload to the repository examples of working with Ansible
 * Install a local prometheus server
-* Achieve stable telemetric responses
+* Achieve stable telemetric responses from ZFT Lab. devices
 
 
 ## Documentation
