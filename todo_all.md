@@ -1,6 +1,6 @@
 # ToDo
 
-### Bugfix
+## Bugfix
 
 * Need fix the problem that caused syslogd and logread to stop working on hi3516ev300 profile
 
@@ -19,13 +19,13 @@
 * Integrate Hi3516Dv300
 
 
-### Monitoring and Management
+## Monitoring and Management
 
 * Upload to the repository examples of working with Ansible
 * Install a local prometheus server
 * Achieve stable telemetric responses
 
 
-### Documentation
+## Documentation
 
 * Create a Wiki page for entering data of boards with motors and protocol specifics
