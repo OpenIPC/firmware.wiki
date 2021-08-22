@@ -15,9 +15,9 @@
 * Add the launch of the Crond daemon
 * Add the Telegram bot script from the old OpenIPC project
 * ~
-* Integrate Hi3516Cv500
-* Integrate Hi3516Dv100/Hi3516Av100
-* Integrate Hi3516Dv300
+* Integrate Hi3516Av300/Hi3516Cv500/Hi3516Dv300
+* Integrate Hi3516Cv200/Hi3518Ev200/Hi3518Ev201
+* Integrate Hi3516Av100/Hi3516Dv100
 
 
 ## Monitoring and Management
