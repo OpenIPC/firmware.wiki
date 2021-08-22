@@ -8,6 +8,7 @@
 ## Improvement and Features
 
 * Make a check for the presence of binary components in the majestic, mini_snmpd, telnetd and other scripts
+* Build the new [motors-openipc](https://github.com/OpenIPC/motors/tree/master/XM) package
 * Integrate the new version of [libjson](https://github.com/json-c/json-c/tree/json-c-0.15) according to the OpenIPC standard and remove the old symlinks
 * Create an Initramfs and cpio build for all platforms
 * Optimize Busybox applets and disable all unnecessary ones
