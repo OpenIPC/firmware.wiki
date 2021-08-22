@@ -17,7 +17,7 @@
   * [Using ipctool](example_ipctool)
   * [GPIO settings](gpio_settings)
   * [ACMEv2](ACMEv2)
-  * [YouTube streaming](YouTube streaming)
+  * [YouTube streaming](YouTube_streaming)
 * Firmware
   * Ready-to-use from [GitHub](https://github.com/OpenIPC/openipc-2.1/releases) & [Telegram](https://t.me/s/openipc_dev)
   * [Source code](source_code)
