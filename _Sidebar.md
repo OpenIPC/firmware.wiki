@@ -5,9 +5,8 @@
 * Introduction
   * [Supported devices](supported_devices)
 * Installation
-  * [HiSilicon based borads](install_hisi)
+  * [HiSilicon based boards](install_hisi)
   * [SigmaStar based boards](install_ssc335)
-  * XM510 based boards
   * [XM530 based boards](install_xm530)
 * Usage
   * [System features](system_features)
