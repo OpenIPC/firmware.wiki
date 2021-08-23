@@ -11,7 +11,7 @@ $ uacme -y -v new
 then issue a certificate for your domain by doing
 
 ```console
-$ uacme -y -v -h /usr/share/uacme/uacme.sh issue www.your.domain.com
+$ uacme -y -v -h /usr/share/uacme/uacme.sh -t EC issue www.your.domain.com
 ```
 
 If everything goes well uacme asks you to set up a challenge, for example
