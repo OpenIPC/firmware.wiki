@@ -38,6 +38,7 @@ PLATFORM=hisilicon  make br-lame-openipc-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-libcurl-openipc-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-libevent-openipc-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-libogg-openipc-{dirclean,rebuild}
+PLATFORM=hisilicon  make br-majestic-hi3516cv500-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-majestic-hi3516ev300-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-mbedtls-openipc-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-opus-openipc-{dirclean,rebuild}
