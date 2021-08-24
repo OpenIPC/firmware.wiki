@@ -32,6 +32,7 @@ PLATFORM=name       make br-vtund-openipc-{dirclean,rebuild}
 #
 PLATFORM=hisilicon  make br-fdk-aac-openipc-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-hisi_gpio_scanner-{dirclean,rebuild}
+PLATFORM=hisilicon  make br-hisilicon-osdrv-hi3516cv500-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-hisilicon-osdrv-hi3516ev300-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-lame-openipc-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-libcurl-openipc-{dirclean,rebuild}
