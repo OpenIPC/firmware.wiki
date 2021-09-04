@@ -2,11 +2,12 @@
 
 ## Bugfix
 
-* Need fix the problem that caused syslogd and logread to stop working on hi3516ev300 profile
+* Need fix the problem that caused syslogd and logread to stop working on hi35{16ev200,16ev300,18ev300} profile
 
 
 ## Improvement and Features
 
+* Urgently add support for Goke processors
 * Make a check for the presence of binary components in the majestic, mini_snmpd, telnetd and other scripts
 * Build the new [motors-openipc](https://github.com/OpenIPC/motors/tree/master/XM) package
 * Integrate the new version of [libjson](https://github.com/json-c/json-c/tree/json-c-0.15) according to the OpenIPC standard and remove the old symlinks
