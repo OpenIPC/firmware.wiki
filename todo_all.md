@@ -14,10 +14,12 @@
 * Optimize Busybox applets and disable all unnecessary ones
 * Add the launch of the Crond daemon
 * Add the Telegram bot script from the old OpenIPC project
+* Optimize the show_modules script to show dynamically consumed memory
 * ~
 * Integrate Hi3516Av300/Hi3516Cv500/Hi3516Dv300
 * Integrate Hi3516Cv200/Hi3518Ev200/Hi3518Ev201
 * Integrate Hi3516Av100/Hi3516Dv100
+    * Connect the script for initializing modules and starting the system
 
 
 ## Monitoring and Management
