@@ -18,7 +18,8 @@
   * [ACMEv2](ACMEv2)
   * [YouTube streaming](YouTube-streaming)
 * Firmware
-  * Ready-to-use from [GitHub](https://github.com/OpenIPC/openipc-2.1/releases) & [Telegram](https://t.me/s/openipc_dev)
+  * Latest from [GitHub](https://github.com/OpenIPC/openipc-2.1/releases/tag/latest)
+  * Hot Honey from [Telegram](https://t.me/s/openipc_dev)
   * [Source code](source_code)
 * Development
   * [FFMPEG usage](dev_ffmpeg_usage)
