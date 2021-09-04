@@ -5,9 +5,10 @@
 #### Run server module on OpenIPC boards
 
 ```console
-$ curl https://raw.githubusercontent.com/widgetii/pqtools/master/hi3516ev300/ittb_ev300_V1.0.1.2.tgz | gzip -d - | tar xvf - -C /tmp
-$ cd /tmp/ittb_ev300_V1.0.1.2/
-$ ./start.sh
+$ pqtools
+
+.....
+
 dev mounted
 libs mounted
 pqtools:begin to run
