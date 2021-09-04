@@ -31,3 +31,15 @@ run uk; run ur; reset
 ### Notes
 
 After the first flash firmware of the device, please run the **firstboot** command to format the jffs2 partition of the settings.
+
+
+### Other info
+
+**The data is obtained on the original firmware**
+
+| Engraving |/sys/class/mstar/msys/CHIP_ID|/sys/devices/soc0/soc_id |/sys/devices/soc0/machine        |
+|---        |---                          |---                      |---                              |
+| SSC337DE | 0xF2                         | 242                     | INFINITY6B0 SSC009B-S01A QFN128 |
+
+
+
