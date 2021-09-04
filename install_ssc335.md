@@ -35,7 +35,7 @@ After the first flash firmware of the device, please run the **firstboot** comma
 
 ### Other info
 
-**The data is obtained on the original firmware**
+**Human-readable processor names for SigmaStar devices, the data is obtained on the original firmware**
 
 | Engraving |/sys/class/mstar/msys/CHIP_ID|/sys/devices/soc0/soc_id |/sys/devices/soc0/machine        |
 |---        |---                          |---                      |---                              |
