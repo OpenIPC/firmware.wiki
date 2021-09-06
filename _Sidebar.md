@@ -5,6 +5,7 @@
 * Introduction
   * [Supported devices](supported_devices)
 * Installation
+  * [Goke based boards](install_goke)
   * [HiSilicon based boards](install_hisi)
   * [SigmaStar based boards](install_ssc335)
   * [XM530 based boards](install_xm530)
