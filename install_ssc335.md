@@ -39,7 +39,8 @@ After the first flash firmware of the device, please run the **firstboot** comma
 
 | Engraving |/sys/class/mstar/msys/CHIP_ID|/sys/devices/soc0/soc_id |/sys/devices/soc0/machine        |
 |---        |---                          |---                      |---                              |
-| SSC337DE | 0xF2                         | 242                     | INFINITY6B0 SSC009B-S01A QFN128 |
+| SSC335    | 0xF2                        | 242                     | INFINITY6B0 SSC009A-S01A QFN88  |
+| SSC337DE  | 0xF2                        | 242                     | INFINITY6B0 SSC009B-S01A QFN128 |
 
 
 
