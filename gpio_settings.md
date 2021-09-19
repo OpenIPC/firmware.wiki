@@ -1,14 +1,16 @@
 ## GPIO Settings
 
-### CamHi boards
+### CamHi/Xin boards
 
-| Processor   | IRCUT1 | IRCUT2 | LIGHT |
-|-------------|--------|--------|-------|
+| Processor   | IRCUT1 | IRCUT2 | LIGHT | USB_ENA |
+|-------------|--------|--------|-------|---------|
 | Hi3516Cv100 |
 | Hi3516Cv200 |
 | Hi3516Cv300 |
-| Hi3516Ev200 |
-| Hi3518Ev200 | 1      | 2      | 48    |
+| Hi3516Ev200 |        |        |       | 9       |
+| Hi3516Ev300 |        |        |       | 7       |
+| Hi3518Ev200 | 1      | 2      | 48    | 
+| Hi3518Ev300 |        |        |       |
 
 -----
 
