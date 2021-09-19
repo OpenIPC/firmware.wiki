@@ -7,8 +7,8 @@
 | Hi3516Cv100 |
 | Hi3516Cv200 |
 | Hi3516Cv300 |
-| Hi3516Ev200 |        |        |       | 9       |
-| Hi3516Ev300 |        |        |       | 7       |
+| Hi3516Ev200 |        |        |       | 9 (invert value) |
+| Hi3516Ev300 |        |        |       | 7 (invert value) |
 | Hi3518Ev200 | 1      | 2      | 48    | 
 | Hi3518Ev300 |        |        |       |
 
