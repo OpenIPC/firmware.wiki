@@ -2,11 +2,11 @@
 
 ### Anjoy boards
 
-| Processor   | IRCUT1 | IRCUT2 | LIGHT |
-|-------------|--------|--------|-------|
-| SSC335      | 78     | 79     | 61    |
-| SSC337      | 78     | 79     | 61    |
-| SSC337DE    |
+| Processor   | IRCUT1 | IRCUT2 | LIGHT | DESTED DEVICES |
+|-------------|--------|--------|-------|----------------|
+| SSC335      | 78     | 79     | 61    | 
+| SSC337      | 78     | 79     | 61    | MC-F40, YM-J10D |
+| SSC337DE    | 78     | 79     | 61    | MC500L8         |
 
 -----
 
