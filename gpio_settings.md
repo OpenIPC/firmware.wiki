@@ -1,5 +1,15 @@
 ## GPIO Settings
 
+### Anjoy boards
+
+| Processor   | IRCUT1 | IRCUT2 | LIGHT |
+|-------------|--------|--------|-------|
+| SSC335      | 78     | 79     | 61    |
+| SSC337      | 78     | 79     | 61    |
+| SSC337DE    |
+
+-----
+
 ### CamHi/Xin boards
 
 | Processor   | IRCUT1 | IRCUT2 | LIGHT | USB_ENA |
