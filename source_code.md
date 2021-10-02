@@ -27,6 +27,7 @@ PLATFORM=name       make br-gdbserver-lite-{dirclean,rebuild}
 PLATFORM=name       make br-gesftpserver-{dirclean,rebuild}
 PLATFORM=name       make br-ipctool-{dirclean,rebuild}
 PLATFORM=name       make br-libyaml-{dirclean,rebuild}
+PLATFORM=name       make br-motors-{dirclean,rebuild}
 PLATFORM=name       make br-node-exporter-{dirclean,rebuild}
 PLATFORM=name       make br-vtund-openipc-{dirclean,rebuild}
 #
