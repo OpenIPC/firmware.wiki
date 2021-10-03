@@ -2,6 +2,9 @@
 
 **Please pay attention to the Navigation Menu on the right side of the page =>**
 
+-----
+
+## Supported boards
 
 | Building status |    SoC    | Files    | Status |
 |-----------------|-----------|----------|--------|
@@ -21,5 +24,6 @@
 
 ## Maintainers
 
-* [zigfisher](https://github.com/ZigFisher)
-* [widgetii](https://github.com/widgetii)
+* [Dmitry Ermakov](https://web.telegram.org/#/im?p=@dimerrr)
+* [Dmitry Ilyin](https://web.telegram.org/#/im?p=@widgetii)
+* [Igor Zalatov](https://web.telegram.org/#/im?p=@FlyRouter)
