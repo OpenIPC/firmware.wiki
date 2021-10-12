@@ -51,6 +51,14 @@
 
 -----
 
+### Tiandy boards
+
+| Processor   | IRCUT1 | IRCUT2 | IRSTATUS | IRCTL | RESET |
+|-------------|--------|--------|----------|-------|-------|
+| SSC335      |        |        |          |       |       |
+
+-----
+
 ### XM boards
 
 | Processor   | IRCUT1 | IRCUT2 | IRSTATUS | IRCTL | ALM_IN | ALM_OUT | ETH_ACT | ETH_STA | RESET | USB_ENA |
