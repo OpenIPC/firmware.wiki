@@ -45,6 +45,8 @@ PLATFORM=hisilicon  make br-mbedtls-openipc-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-opus-openipc-{dirclean,rebuild}
 PLATFORM=hisilicon  make br-uacme-openipc-{dirclean,rebuild}
 #
+PLATFORM=novatek    make br-novatek-osdrv-nt9856x-{dirclean,rebuild}
+#
 PLATFORM=sigmastar  make br-libhv-openipc-{dirclean,rebuild}
 PLATFORM=sigmastar  make br-libsrt-openipc-{dirclean,rebuild}
 PLATFORM=sigmastar  make br-majestic-ssc335-{dirclean,rebuild}
