@@ -4,7 +4,7 @@
 
 -----
 
-## Supported boards
+## Supported devices
 
 You can view a list of all supported devices and their current status [here](https://github.com/OpenIPC/openipc-2.1#downloads-for-research-only-without-any-guarantee-)
 
