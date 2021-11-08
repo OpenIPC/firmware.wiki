@@ -1,3 +1,7 @@
+## Preamble
+
+Majestic is a video streaming application, the heart of our firmware (in relation to camera/video surveillance functionality). It's configurable via file /etc/majestic.yaml and by default has many features/services enabled. Unneded options can be turned off for better security and performance.
+
 ## Camera related URLs in firmware
 
 With firmware running, you can access the camera using URLs below (192.168.1.10 is an example IP address):
