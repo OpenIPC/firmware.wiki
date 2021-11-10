@@ -13,6 +13,7 @@ if [ "$WIFI" = "xm711" ]; then
     insmod /lib/modules/3.10.103+/xiongmai/wifi_pdn.ko value=96
     insmod /lib/modules/3.10.103+/xiongmai/compat.ko
     insmod /lib/modules/3.10.103+/kernel/net/wireless/cfg80211.ko  # grab from original firmware
+    insmod /lib/modules/3.10.103+/kernel/net/mac80211/mac80211.ko
     insmod /lib/modules/3.10.103+/xiongmai/xm711.ko
 fi
 ```
@@ -25,6 +26,6 @@ iface eth2 inet dhcp
     pre-up wifi xm711
     pre-up wpa_passphrase "SSID" "password" >/tmp/wpa_supplicant.conf
     pre-up sed -i '2i \\tscan_ssid=1' /tmp/wpa_supplicant.conf
-    pre-up (sleep 3; wpa_supplicant -B -Dnl80211 -iwlan0 -c/tmp/wpa_supplicant.conf)
+    pre-up (sleep 3; wpa_supplicant -B -Dnl80211 -ieth2 -c/tmp/wpa_supplicant.conf)
     post-down killall -q wpa_supplicant
 ```
