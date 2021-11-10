@@ -18,6 +18,7 @@
   * [GPIO settings](gpio_settings)
   * [ACMEv2](ACMEv2)
   * [YouTube streaming](YouTube-streaming)
+  * [WiFi XM530](wifi_xm530)
 * Firmware
   * [Latest from GitHub](https://github.com/OpenIPC/openipc-2.1/releases/tag/latest)
   * [Honey from Telegram](https://t.me/s/openipc_dev)
