@@ -27,7 +27,7 @@ Night API endpoint (make sure `nightAPI` in `nightMode` is enabled or use it fro
 * http://192.168.1.10/night/off - Turn off night mode (set to day)
 * http://192.168.1.10/night/invert - Invert current mode
 
-### Playing audio on camera via network
+### Playing audio on camera via network (Hisilicon/Goke only)
 
 `curl -T test.pcm http://10.216.128.66:8888/play_audio`
 
