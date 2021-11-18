@@ -26,6 +26,21 @@
 
 -----
 
+### Herospeed/Longse/Cantonk boards
+
+| Processor   | IRCUT1 | IRCUT2 | IRSTATUS | IRCTL | USB_ENA |
+|-------------|--------|--------|----------|-------|---------|
+| Gk7205v200  | 12     | 13     |          | 4     |         |
+|             |        |        |          |       |         |
+| Hi3516Cv100 |
+| Hi3516Cv200 |
+| Hi3516Cv300 |
+| Hi3518Ev200 | 64     | 65     |
+| Hi3516Ev200 |
+| Hi3516Av300 | 5      | 6      |
+
+-----
+
 ### JVT boards
 
 | Processor   | IRCUT1 | IRCUT2 | LIGHT |
@@ -35,19 +50,6 @@
 | Hi3516Cv300 |
 | Hi3516Ev200 |
 | Hi3518Ev200 | 64     | 65     | 47    |
-
------
-
-### Herospeed (Longse) boards
-
-| Processor   | IRCUT1 | IRCUT2 | LIGHT |
-|-------------|--------|--------|-------|
-| Hi3516Cv100 |
-| Hi3516Cv200 |
-| Hi3516Cv300 |
-| Hi3518Ev200 | 64     | 65     |
-| Hi3516Ev200 |
-| Hi3516Av300 | 5      | 6      |
 
 -----
 
