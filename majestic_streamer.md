@@ -4,7 +4,7 @@ Majestic is a video streaming application, the heart of our firmware (in relatio
 
 ## Camera related URLs in firmware
 
-With firmware running, you can access the camera using URLs below (192.168.1.10 is an example IP address):
+With firmware running, you can access the camera using URLs below (192.168.1.10 is an example of camera IP address):
 
 ### Live video
 
@@ -39,11 +39,11 @@ Use `convert -verbose -sampling-factor 4:2:0 -size 1920x1080 -depth 8 image.yuv 
 * http://192.168.1.10/audio.mp3 - [MP3](https://en.wikipedia.org/wiki/MP3) audio stream
 * http://192.168.1.10/audio.alaw - [A-law](https://en.wikipedia.org/wiki/A-law_algorithm) compressed audio stream
 
-Use `ffplay -ar 48000 -ac 1 -f alaw http://192.168.1.10/audio.alaw`, where `48000` - sample rate
+Use `ffplay -ar 48000 -ac 1 -f alaw http://192.168.1.10/audio.alaw`, where `48000` is sample rate
 
 * http://192.168.1.10/audio.ulaw - [μ-law](https://en.wikipedia.org/wiki/%CE%9C-law_algorithm) compressed audio stream
 
-Use `ffplay -ar 48000 -ac 1 -f mulaw http://192.168.1.10/audio.ulaw`, where `48000` - sample rate
+Use `ffplay -ar 48000 -ac 1 -f mulaw http://192.168.1.10/audio.ulaw`, where `48000` is sample rate
 
 * http://192.168.1.10/audio.g711a - [G.711](https://en.wikipedia.org/wiki/G.711) A-law audio stream
 
