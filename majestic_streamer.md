@@ -22,7 +22,7 @@ With firmware running, you can access the camera using URLs below (192.168.1.10 
 * http://192.168.1.10/image.dng - snapshot from sensor in RAW (Adobe DNG) format (only for v>=2 HiSilicon processors)
 * http://192.168.1.10/image.yuv - snapshot in YUV420 format
 
-### Audio
+### Audio input
 
 * http://192.168.1.10/audio.mp3 - MP3 audio stream
 * http://192.168.1.10/audio.pcm - Raw PCM audio stream
@@ -32,12 +32,6 @@ With firmware running, you can access the camera using URLs below (192.168.1.10 
 
 To play it from the command line use `ffplay -ar 8000 -ac 1 -f alaw http://192.168.1.10/audio.g711a`
 
-Night API endpoint (make sure `nightAPI` in `nightMode` is enabled or use it from a camera without restrictions):
-
-* http://192.168.1.10/night/on - Turn on night mode
-* http://192.168.1.10/night/off - Turn off night mode (set to day)
-* http://192.168.1.10/night/invert - Invert current mode
-
 ### Playing audio on camera via network (Hisilicon/Goke only)
 
 `curl -T test.pcm http://10.216.128.66:8888/play_audio`
@@ -45,3 +39,11 @@ Night API endpoint (make sure `nightAPI` in `nightMode` is enabled or use it fro
 pcm file format can be prepared using sox:
 
 `sox speech.mp3 -t raw -r 8000 -e signed -b 16 -c 1 test.pcm`
+
+### API
+
+Night API endpoint (make sure `nightAPI` in `nightMode` is enabled or use it from a camera without restrictions):
+
+* http://192.168.1.10/night/on - Turn on night mode
+* http://192.168.1.10/night/off - Turn off night mode (set to day)
+* http://192.168.1.10/night/invert - Invert current mode
