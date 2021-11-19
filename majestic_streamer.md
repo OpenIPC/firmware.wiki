@@ -26,7 +26,7 @@ Supports specific image parameters in URL like `/image.jpg?width=640&height=360&
 
 * http://192.168.1.10/image.heif - image snapshot in [HEIF](https://en.wikipedia.org/wiki/High_Efficiency_Image_File_Format)
 * http://192.168.1.10/image.dng - snapshot from sensor in RAW [Adobe DNG](https://en.wikipedia.org/wiki/Digital_Negative) format (only for v>=2 HiSilicon processors)
-* http://192.168.1.10/image.yuv - snapshot in YUV420 format
+* http://192.168.1.10/image.yuv - snapshot in [YUV420](https://en.wikipedia.org/wiki/YUV) format
 
 Use `convert -verbose -sampling-factor 4:2:0 -size 1920x1080 -depth 8 image.yuv image.png` to convert to usable format, where `1920x1080` is picture resolution from video0 and `.png` is a target format.
 
