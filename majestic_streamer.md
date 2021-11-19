@@ -9,9 +9,9 @@ With firmware running, you can access the camera using URLs below (192.168.1.10 
 ### Live video
 
 * http://192.168.1.10/ - [HLS](https://en.wikipedia.org/wiki/HTTP_Live_Streaming) live streaming is web browser
-* http://192.168.1.10/mjpeg.html - [MJPEG](https://en.wikipedia.org/wiki/Motion_JPEG) & MP3 streaming in web browser
+* http://192.168.1.10/mjpeg.html - [MJPEG](https://en.wikipedia.org/wiki/Motion_JPEG) & [MP3](https://en.wikipedia.org/wiki/MP3) streaming in web browser
 * http://192.168.1.10/video.mp4 - [MP4](https://en.wikipedia.org/wiki/MPEG-4_Part_14) video (Fragmented MP4) 
-* rtsp://192.168.1.10 - Main channel of RTSP stream (section "video0:" in config )
+* rtsp://192.168.1.10 - Main channel of [RTSP](https://en.wikipedia.org/wiki/RTSP) stream (section "video0:" in config )
 * rtsp://192.168.1.10/stream=1 - Second channel RTSP streamer (section "video1:" in config )
 
 ### Still image
