@@ -17,8 +17,14 @@ With firmware running, you can access the camera using URLs below (192.168.1.10 
 ### Still image
 
 * http://192.168.1.10/image.jpg - image shapshot in JPEG 
+
+Supports specific image parameters in URL like `/image.jpg?width=640&height=360&qfactor=73&color2gray=1`:
+1) `width` and `height` - size of picture to scale original image
+2) `qfactor` - JPEG quality factor between 1 and 99
+3) `color2gray` - force to grayscale convertion
+4) `crop` - crop image in format `16x16x320x320`, where first numbers are left and top image coordinates and others are image width and height
+
 * http://192.168.1.10/image.heif - image snapshot in [HEIF](https://en.wikipedia.org/wiki/High_Efficiency_Image_File_Format)
-* http://192.168.1.10/image.jpg?width=640&height=360&qfactor=73&color2gray=1
 * http://192.168.1.10/image.dng - snapshot from sensor in RAW [Adobe DNG](https://en.wikipedia.org/wiki/Digital_Negative) format (only for v>=2 HiSilicon processors)
 * http://192.168.1.10/image.yuv - snapshot in YUV420 format
 
