@@ -16,7 +16,7 @@ With firmware running, you can access the camera using URLs below (192.168.1.10 
 
 ### Still image
 
-* http://192.168.1.10/image.jpg - image snapshot in [JPEG](https://en.wikipedia.org/wiki/JPEG) 
+* http://192.168.1.10/image.jpg - image snapshot in [JPEG](https://en.wikipedia.org/wiki/JPEG) format
 
 Supports specific image parameters in URL like `/image.jpg?width=640&height=360&qfactor=73&color2gray=1`:
 1) `width` and `height` - size of picture to scale original image
@@ -24,7 +24,7 @@ Supports specific image parameters in URL like `/image.jpg?width=640&height=360&
 3) `color2gray` - force to grayscale convertion
 4) `crop` - crop image in format `16x16x320x320`, where first numbers are left and top image coordinates and others are image width and height
 
-* http://192.168.1.10/image.heif - image snapshot in [HEIF](https://en.wikipedia.org/wiki/High_Efficiency_Image_File_Format)
+* http://192.168.1.10/image.heif - image snapshot in [HEIF](https://en.wikipedia.org/wiki/High_Efficiency_Image_File_Format) format
 * http://192.168.1.10/image.yuv - image snapshot in [YUV420](https://en.wikipedia.org/wiki/YUV) format
 
 Use `convert -verbose -sampling-factor 4:2:0 -size 1920x1080 -depth 8 image.yuv image.png` to convert to usable format, where `1920x1080` is picture resolution from video0 and `.png` is a target format.
