@@ -16,7 +16,7 @@ With firmware running, you can access the camera using URLs below (192.168.1.10 
 
 ### Still image
 
-* http://192.168.1.10/image.jpg - image shapshot in JPEG 
+* http://192.168.1.10/image.jpg - image snapshot in JPEG 
 
 Supports specific image parameters in URL like `/image.jpg?width=640&height=360&qfactor=73&color2gray=1`:
 1) `width` and `height` - size of picture to scale original image
