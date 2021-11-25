@@ -1,13 +1,18 @@
-## Firmware openipc-2.1
+## Basic information
 
-**Please pay attention to the Navigation Menu on the right side of the page =>**
+The OpenIPC is a alternative [firmware](https://github.com/OpenIPC) for IP cameras and kind of umbrella for other projects that are components of our system.
 
+The OpenIPC is a Linux operating system based on Buildroot/OpenWrt projects and targeting IP cameras with chipsets from different vendors, starting with HiSilicon Hi35xx, XiongmaiTech XM5xx and SigmaStar SSC335.
 
-## Maintainers
+[Igor Zalatov](https://web.telegram.org/#/im?p=@FlyRouter) - project founder and development coordinator.
 
-* [Dmitry Ermakov](https://web.telegram.org/#/im?p=@dimerrr)
-* [Dmitry Ilyin](https://web.telegram.org/#/im?p=@widgetii)
-* [Igor Zalatov](https://web.telegram.org/#/im?p=@FlyRouter)
+[Dmitry Ilyin](https://web.telegram.org/#/im?p=@widgetii), [Maxim Chertov](https://web.telegram.org/#/im?p=@mAX3773), [Sergey Sharshunov](https://web.telegram.org/#/im?p=@USSSSSH) - main participants and co-founders of the project.
+
+[Dmitry Ermakov](https://web.telegram.org/#/im?p=@dimerrr) - responsible developers
+
+Everyone is welcome and can use/contribute to project in any way they find useful !
+
+We would be grateful for the feedback and suggestions.
 
 
 ## Official links
@@ -43,7 +48,7 @@
 
 ### Streamers
 
-* [majestic](https://github.com/OpenIPC/majestic_issues/issues) - Universal IPCam streamer
+* [majestic](https://github.com/OpenIPC/firmware/wiki/majestic_streamer) - Universal IPCam streamer
 * [mini](https://github.com/OpenIPC/mini) - OpenSource Mini IP camera streamer
 
 ### Tools
