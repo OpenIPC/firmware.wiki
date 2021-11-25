@@ -20,13 +20,13 @@
   * [YouTube streaming](YouTube-streaming)
   * [WiFi XM530](wifi_xm530)
 * Firmware
-  * [Latest from GitHub](https://github.com/OpenIPC/openipc-2.1/releases/tag/latest)
+  * [Latest from GitHub](https://github.com/OpenIPC/firmware/releases/tag/latest)
   * [Honey from Telegram](https://t.me/s/openipc_dev)
   * [Source code](source_code)
 * Development
   * [FFMPEG usage](dev_ffmpeg_usage)
 * Contacts
-  * [Bug reports](https://github.com/OpenIPC/openipc-v2.1/issues)
+  * [Bug reports](https://github.com/OpenIPC/firmware/issues)
 * Roadmap
   * [ToDo](todo_all)
 
