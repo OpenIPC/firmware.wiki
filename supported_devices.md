@@ -1,5 +1,9 @@
 ## Supported devices
 
+**You can view a list of all supported devices and their current status** [**here**](https://github.com/OpenIPC/firmware#downloads-for-research-only-without-any-guarantee-)
+
+-----
+
 ### Processors
 
 * [**Fullhan**](https://www.fullhan.com/en/index.php) (see code in [br-ext-chip-fullhan](https://github.com/OpenIPC/openipc-2.1/tree/master/br-ext-chip-fullhan))
