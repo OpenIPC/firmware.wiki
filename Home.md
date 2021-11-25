@@ -2,7 +2,7 @@
 
 The OpenIPC is a alternative [firmware](https://github.com/OpenIPC) for IP cameras and kind of umbrella for other projects that are components of our system.
 
-The OpenIPC is a Linux operating system based on Buildroot/OpenWrt projects and targeting IP cameras with chipsets from different vendors, starting with HiSilicon Hi35xx, XiongmaiTech XM5xx and SigmaStar SSC335.
+The OpenIPC is a Linux operating system based on Buildroot/OpenWrt projects and targeting IP cameras with chipsets from different vendors, starting with Goke GK72xx, HiSilicon Hi35xx, SigmaStar SSC33x and XiongmaiTech XM5xx.
 
 [Igor Zalatov](https://web.telegram.org/#/im?p=@FlyRouter) - project founder and development coordinator.
 
