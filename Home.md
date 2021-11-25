@@ -2,7 +2,6 @@
 
 **Please pay attention to the Navigation Menu on the right side of the page =>**
 
----------------------------------------------------------------------------------
 
 ## Maintainers
 
@@ -10,7 +9,6 @@
 * [Dmitry Ilyin](https://web.telegram.org/#/im?p=@widgetii)
 * [Igor Zalatov](https://web.telegram.org/#/im?p=@FlyRouter)
 
----------------------------------------------------------------------------------
 
 ## Official links
 
@@ -20,7 +18,6 @@
 * [OpenIPC on Twitter](https://twitter.com/openipc) - Our main news
 * [OpenIPC on YouTube](https://www.youtube.com/channel/UCaXlbR2uGTRFh8jQ2lCFd2g) - Our instructions and streams (in the plans)
 
----------------------------------------------------------------------------------
 
 ## Telegram chat groups
 
@@ -35,7 +32,6 @@
 * [OpenIPC updates](https://t.me/s/openipc_updates) (RU) - Firmware & Software updates information channel
 * [OpenIPC dev](https://t.me/s/openipc_dev) - Firmware & Software development channel
 
----------------------------------------------------------------------------------
 
 ## Team developments
 
