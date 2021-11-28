@@ -41,6 +41,14 @@
 
 -----
 
+### Jabsco boards
+
+| Processor   | IRCUT1 | IRCUT2 | IRSTATUS |
+|-------------|--------|--------|----------|
+| Hi3516Ev200 | 52     | 53     | 9        |
+
+-----
+
 ### JVT boards
 
 | Processor   | IRCUT1 | IRCUT2 | LIGHT |
