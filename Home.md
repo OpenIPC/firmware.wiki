@@ -1,8 +1,8 @@
 ## Basic information
 
-The OpenIPC is a alternative [firmware](https://github.com/OpenIPC) for IP cameras and kind of umbrella for other projects that are components of our system.
+The OpenIPC is an alternative [firmware](https://github.com/OpenIPC) for IP cameras and a kind of umbrella for other projects that are components of our system.
 
-The OpenIPC is a Linux operating system based on Buildroot/OpenWrt projects and targeting IP cameras with chipsets from different vendors, starting with Goke GK72xx, HiSilicon Hi35xx, SigmaStar SSC33x and XiongmaiTech XM5xx.
+The OpenIPC is a Linux operating system based on Buildroot/OpenWrt projects and targeting IP cameras with chipsets from different vendors, starting with Goke GK72xx, HiSilicon Hi35xx, SigmaStar SSC33x, and XiongmaiTech XM5xx.
 
 [Igor Zalatov](https://web.telegram.org/#/im?p=@FlyRouter) - project founder and development coordinator.
 
@@ -10,7 +10,7 @@ The OpenIPC is a Linux operating system based on Buildroot/OpenWrt projects and 
 
 [Dmitry Ermakov](https://web.telegram.org/#/im?p=@dimerrr) - responsible developers
 
-Everyone is welcome and can use/contribute to project in any way they find useful !
+Everyone is welcome and can use/contribute to the project in any way they find useful!
 
 We would be grateful for the feedback and suggestions.
 
@@ -53,14 +53,11 @@ We would be grateful for the feedback and suggestions.
 
 ### Tools
 
-* [ipctool](https://openipc.github.io/ipctool) - Simple utility to check hardware information for IP cameras
-* [yaml-cli](https://github.com/OpenIPC/yaml-cli) - Simple yaml-cli for OpenIPC project
+* [ipctool](https://openipc.github.io/ipctool) - Tool (and library) for checking IP camera hardware
+* [yaml-cli](https://github.com/OpenIPC/yaml-cli) - Tool for change setting in CLI 
 * [glutinium](https://github.com/ZigFisher/Glutinium) - Additional OpenWRT packages
 
-### Windows
+### Windows software
 
-* [exipcam](http://team.openipc.org/exipcam) - Cool utility for repairing IPCam (For Windows, work in Linux via Wine)
-* [ipcam_dms](http://team.openipc.org/ipcam_dms) - IPCam Device Management System (For Windows, work in Linux via Wine)
-
-
-
+* [exipcam](http://team.openipc.org/exipcam) - Cool utility for repairing IPCam (For Windows, works in Linux via Wine)
+* [ipcam_dms](http://team.openipc.org/ipcam_dms) - IPCam Device Management System (For Windows, works in Linux via Wine)
