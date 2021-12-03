@@ -17,7 +17,7 @@ We would be grateful for the feedback and suggestions.
 | [Dmitry Ermakov](https://web.telegram.org/#/im?p=@dimerrr)    | main participant                  | coupler, firmware, ipctool|
 | [Igor Zalatov](https://web.telegram.org/#/im?p=@FlyRouter)    | **project founder and development coordinator** | firmware |
 | [Maxim Chertov](https://web.telegram.org/#/im?p=@mAX3773)     | co-founder of the OpenIPC project | mini |
-| [Paul Philippov](https://web.telegram.org/#/im?p=@themactep)  | main participant                  | [microbe-web](https://github.com/OpenIPC/microbe-web)
+| [Paul Philippov](https://web.telegram.org/#/im?p=@themactep)  | main participant                  | [microbe-web](https://github.com/OpenIPC/microbe-web), yaml-cli
 | [Sergey Sharshunov](https://web.telegram.org/#/im?p=@USSSSSH) | co-founder of the OpenIPC project |  |
 
 
