@@ -4,15 +4,21 @@ The OpenIPC is an alternative [firmware](https://github.com/OpenIPC) for IP came
 
 The OpenIPC is a Linux operating system based on Buildroot/OpenWrt projects and targeting IP cameras with chipsets from different vendors, starting with Goke GK72xx, HiSilicon Hi35xx, SigmaStar SSC33x, and XiongmaiTech XM5xx.
 
-[Igor Zalatov](https://web.telegram.org/#/im?p=@FlyRouter) - project founder and development coordinator.
-
-[Dmitry Ilyin](https://web.telegram.org/#/im?p=@widgetii), [Maxim Chertov](https://web.telegram.org/#/im?p=@mAX3773), [Sergey Sharshunov](https://web.telegram.org/#/im?p=@USSSSSH) - main participants and co-founders of the project.
-
-[Dmitry Ermakov](https://web.telegram.org/#/im?p=@dimerrr) - responsible developers
-
 Everyone is welcome and can use/contribute to the project in any way they find useful!
 
 We would be grateful for the feedback and suggestions.
+
+
+### Developers
+
+| Name | Role | Participation |
+|------|------|---------------|
+| [Dmitry Ilyin](https://web.telegram.org/#/im?p=@widgetii)     | co-founder and main participant of the OpenIPC project | ipctool, majestic, smolrtsp
+| [Dmitry Ermakov](https://web.telegram.org/#/im?p=@dimerrr)    | main participant                  | coupler, firmware, ipctool|
+| [Igor Zalatov](https://web.telegram.org/#/im?p=@FlyRouter)    | **project founder and development coordinator** | firmware |
+| [Maxim Chertov](https://web.telegram.org/#/im?p=@mAX3773)     | co-founder of the OpenIPC project | mini |
+| [Paul Philippov](https://web.telegram.org/#/im?p=@themactep)  | main participant                  | [microbe-web](https://github.com/OpenIPC/microbe-web)
+| [Sergey Sharshunov](https://web.telegram.org/#/im?p=@USSSSSH) | co-founder of the OpenIPC project |  |
 
 
 ## Official links
