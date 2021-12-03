@@ -9,18 +9,6 @@ Everyone is welcome and can use/contribute to the project in any way they find u
 We would be grateful for the feedback and suggestions.
 
 
-### Developers
-
-| Name | Role | Participation |
-|------|------|---------------|
-| [Dmitry Ilyin](https://web.telegram.org/#/im?p=@widgetii)     | co-founder and main participant of the OpenIPC project | ipctool, majestic, smolrtsp
-| [Dmitry Ermakov](https://web.telegram.org/#/im?p=@dimerrr)    | main participant                  | coupler, firmware, ipctool|
-| [Igor Zalatov](https://web.telegram.org/#/im?p=@FlyRouter)    | **project founder and development coordinator** | firmware |
-| [Maxim Chertov](https://web.telegram.org/#/im?p=@mAX3773)     | co-founder of the OpenIPC project | mini |
-| [Paul Philippov](https://web.telegram.org/#/im?p=@themactep)  | main participant                  | [microbe-web](https://github.com/OpenIPC/microbe-web), yaml-cli
-| [Sergey Sharshunov](https://web.telegram.org/#/im?p=@USSSSSH) | co-founder of the OpenIPC project |  |
-
-
 ## Official links
 
 * [OpenIPC on GitHub](https://github.com/OpenIPC/) - GitHub organization, most projects are hosted here
@@ -67,3 +55,15 @@ We would be grateful for the feedback and suggestions.
 
 * [exipcam](http://team.openipc.org/exipcam) - Cool utility for repairing IPCam (For Windows, works in Linux via Wine)
 * [ipcam_dms](http://team.openipc.org/ipcam_dms) - IPCam Device Management System (For Windows, works in Linux via Wine)
+
+
+## Developers
+
+| Name | Role | Participation |
+|------|------|---------------|
+| [Dmitry Ilyin](https://web.telegram.org/#/im?p=@widgetii)     | co-founder and main participant of the OpenIPC project | ipctool, majestic, smolrtsp
+| [Dmitry Ermakov](https://web.telegram.org/#/im?p=@dimerrr)    | main participant                  | coupler, firmware, ipctool|
+| [Igor Zalatov](https://web.telegram.org/#/im?p=@FlyRouter)    | **project founder and development coordinator** | firmware |
+| [Maxim Chertov](https://web.telegram.org/#/im?p=@mAX3773)     | co-founder of the OpenIPC project | mini |
+| [Paul Philippov](https://web.telegram.org/#/im?p=@themactep)  | main participant                  | [microbe-web](https://github.com/OpenIPC/microbe-web), yaml-cli
+| [Sergey Sharshunov](https://web.telegram.org/#/im?p=@USSSSSH) | co-founder of the OpenIPC project |  |
