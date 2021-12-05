@@ -4,6 +4,7 @@
 
 * Introduction
   * [Supported devices](supported_devices)
+  * [Developers](developers)
 * Installation
   * [Goke based boards](install_goke)
   * [HiSilicon based boards](install_hisi)
