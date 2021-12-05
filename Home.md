@@ -67,3 +67,4 @@ We would be grateful for the feedback and suggestions.
 | [Maxim Chertov](https://web.telegram.org/#/im?p=@mAX3773)     | co-founder of the OpenIPC project | mini |
 | [Paul Philippov](https://web.telegram.org/#/im?p=@themactep)  | main participant                  | [microbe-web](https://github.com/OpenIPC/microbe-web), yaml-cli
 | [Sergey Sharshunov](https://web.telegram.org/#/im?p=@USSSSSH) | co-founder of the OpenIPC project |  |
+| [Vasiliy](https://web.telegram.org/#/im?p=@?)                 | general facilitator               |  |
