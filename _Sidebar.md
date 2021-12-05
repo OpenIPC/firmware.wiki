@@ -4,7 +4,6 @@
 
 * Introduction
   * [Supported devices](supported_devices)
-  * [Developers](developers)
 * Installation
   * [Goke based boards](install_goke)
   * [HiSilicon based boards](install_hisi)
@@ -30,5 +29,6 @@
   * [Bug reports](https://github.com/OpenIPC/firmware/issues)
 * Roadmap
   * [ToDo](todo_all)
+  * [Developers](developers)
 
 -----
