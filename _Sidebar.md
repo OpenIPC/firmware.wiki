@@ -12,6 +12,7 @@
 * Usage
   * [System features](system_features)
   * [Majestic streamer](majestic_streamer)
+  * [Microbe WEB interface](microbe-web)
   * [Image quality tuning](Image-quality-tuning)
   * [Memory tuning](Memory-tuning)
   * [Using ipctool](example_ipctool)
