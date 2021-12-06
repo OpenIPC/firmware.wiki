@@ -67,8 +67,8 @@ We would be grateful for the feedback and suggestions.
 | [Ivan Pozdeev](https://web.telegram.org/#/im?p=@John)            | developer                         | [microbe-web](https://github.com/OpenIPC/microbe-web), [yaml-cli](https://github.com/OpenIPC/yaml-cli) |
 | [Konstantin](#)                                                  | developer                         | [hisi-trace](https://github.com/OpenIPC/hisi-trace), [yaml-cli](https://github.com/OpenIPC/yaml-cli) |
 | [Maksim Patrushev](https://web.telegram.org/#/im?p=@maxi380)     | developer                         | [motors](https://github.com/OpenIPC/motors) |
-| [Maxim Chertov](https://web.telegram.org/#/im?p=@mAX3773)        | co-founder of the OpenIPC project | [ipctool](https://github.com/OpenIPC/ipctool), [mini](https://github.com/OpenIPC/mini) |
+| [Maxim Chertov](https://web.telegram.org/#/im?p=@mAX3773)        | co-founder of the OpenIPC project | [chaos_calmer](https://github.com/OpenIPC/chaos_calmer), [ipctool](https://github.com/OpenIPC/ipctool), [mini](https://github.com/OpenIPC/mini) |
 | [Paul Philippov](https://web.telegram.org/#/im?p=@themactep)     | main participant                  | [microbe-web](https://github.com/OpenIPC/microbe-web) |
-| [Sergey Sharshunov](https://web.telegram.org/#/im?p=@USSSSSH)    | co-founder of the OpenIPC project | [burn](https://github.com/OpenIPC/burn) |
+| [Sergey Sharshunov](https://web.telegram.org/#/im?p=@USSSSSH)    | co-founder of the OpenIPC project | [chaos_calmer](https://github.com/OpenIPC/chaos_calmer), [burn](https://github.com/OpenIPC/burn) |
 | [Temirkhan Myrzamadi](https://web.telegram.org/#/im?p=@hirrolot) | main participant                  | [smolrtsp](https://github.com/OpenIPC/smolrtsp)
 | [Vasiliy Yakovlev](https://web.telegram.org/#/im?p=@#)           | general facilitator               |  |
