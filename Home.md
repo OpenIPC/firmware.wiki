@@ -61,7 +61,7 @@ We would be grateful for the feedback and suggestions.
 
 | Name | Role | Participation |
 |------|------|---------------|
-| [Dmitry Ilyin](https://web.telegram.org/#/im?p=@widgetii)        | co-founder and main participant of the OpenIPC project | [ipctool](https://github.com/OpenIPC/ipctool), [majestic](https://github.com/OpenIPC/majestic_issues), [mini](https://github.com/OpenIPC/mini) |
+| [Dmitry Ilyin](https://web.telegram.org/#/im?p=@widgetii)        | co-founder and main participant of the OpenIPC project | [ipctool](https://github.com/OpenIPC/ipctool), [majestic](https://github.com/OpenIPC/majestic_issues), [mini](https://github.com/OpenIPC/mini), [motors](https://github.com/OpenIPC/motors) |
 | [Dmitry Ermakov](https://web.telegram.org/#/im?p=@dimerrr)       | main participant                  | [coupler](https://github.com/OpenIPC/coupler), [firmware](https://github.com/OpenIPC/firmware), [ipctool](https://github.com/OpenIPC/ipctool) |
 | [Igor Zalatov](https://web.telegram.org/#/im?p=@FlyRouter)       | **project founder and development coordinator** | [chaos_calmer](https://github.com/OpenIPC/chaos_calmer), [firmware](https://github.com/OpenIPC/firmware), [wiki](https://github.com/OpenIPC/firmware/wiki) |
 | [Ivan Pozdeev](https://web.telegram.org/#/im?p=@John)            | developer                         | [microbe-web](https://github.com/OpenIPC/microbe-web), [yaml-cli](https://github.com/OpenIPC/yaml-cli) |
