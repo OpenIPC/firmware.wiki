@@ -61,11 +61,12 @@ We would be grateful for the feedback and suggestions.
 
 | Name | Role | Participation |
 |------|------|---------------|
-| [Dmitry Ilyin](https://web.telegram.org/#/im?p=@widgetii)     | co-founder and main participant of the OpenIPC project | ipctool, majestic |
-| [Dmitry Ermakov](https://web.telegram.org/#/im?p=@dimerrr)    | main participant                  | coupler, firmware, ipctool|
-| [Igor Zalatov](https://web.telegram.org/#/im?p=@FlyRouter)    | **project founder and development coordinator** | firmware |
-| [Maxim Chertov](https://web.telegram.org/#/im?p=@mAX3773)     | co-founder of the OpenIPC project | mini |
-| [Paul Philippov](https://web.telegram.org/#/im?p=@themactep)  | main participant                  | [microbe-web](https://github.com/OpenIPC/microbe-web) |
-| [Sergey Sharshunov](https://web.telegram.org/#/im?p=@USSSSSH) | co-founder of the OpenIPC project | [burn](https://github.com/OpenIPC/burn) |
-| John                                                          | developer                         | [yaml-cli](https://github.com/OpenIPC/yaml-cli)
-| [Vasiliy](https://web.telegram.org/#/im?p=@?)                 | general facilitator               |  |
+| [Dmitry Ilyin](https://web.telegram.org/#/im?p=@widgetii)        | co-founder and main participant of the OpenIPC project | ipctool, majestic |
+| [Dmitry Ermakov](https://web.telegram.org/#/im?p=@dimerrr)       | main participant                  | coupler, firmware, ipctool|
+| [Igor Zalatov](https://web.telegram.org/#/im?p=@FlyRouter)       | **project founder and development coordinator** | firmware |
+| [Maxim Chertov](https://web.telegram.org/#/im?p=@mAX3773)        | co-founder of the OpenIPC project | mini |
+| [Paul Philippov](https://web.telegram.org/#/im?p=@themactep)     | main participant                  | [microbe-web](https://github.com/OpenIPC/microbe-web) |
+| [Sergey Sharshunov](https://web.telegram.org/#/im?p=@USSSSSH)    | co-founder of the OpenIPC project | [burn](https://github.com/OpenIPC/burn) |
+| [Temirkhan Myrzamadi](https://web.telegram.org/#/im?p=@hirrolot) | main participant                  | [smolrtsp](https://github.com/OpenIPC/smolrtsp)
+| John                                                             | developer                         | [yaml-cli](https://github.com/OpenIPC/yaml-cli)
+| [Vasiliy](https://web.telegram.org/#/im?p=@?)                    | general facilitator               |  |
