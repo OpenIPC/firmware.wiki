@@ -61,11 +61,11 @@ We would be grateful for the feedback and suggestions.
 
 | Name | Role | Participation |
 |------|------|---------------|
-| [Dmitry Ilyin](https://web.telegram.org/#/im?p=@widgetii)        | co-founder and main participant of the OpenIPC project | ipctool, majestic |
-| [Dmitry Ermakov](https://web.telegram.org/#/im?p=@dimerrr)       | main participant                  | coupler, firmware, ipctool|
-| [Igor Zalatov](https://web.telegram.org/#/im?p=@FlyRouter)       | **project founder and development coordinator** | firmware |
+| [Dmitry Ilyin](https://web.telegram.org/#/im?p=@widgetii)        | co-founder and main participant of the OpenIPC project | [ipctool](https://github.com/OpenIPC/ipctool), majestic, [mini](https://github.com/OpenIPC/mini) |
+| [Dmitry Ermakov](https://web.telegram.org/#/im?p=@dimerrr)       | main participant                  | [coupler](https://github.com/OpenIPC/coupler), [firmware](https://github.com/OpenIPC/firmware), [ipctool](https://github.com/OpenIPC/ipctool) |
+| [Igor Zalatov](https://web.telegram.org/#/im?p=@FlyRouter)       | **project founder and development coordinator** | [chaos_calmer](https://github.com/OpenIPC/chaos_calmer), [firmware](https://github.com/OpenIPC/firmware) |
 | [Ivan Pozdeev](https://web.telegram.org/#/im?p=@John)               | developer                         | [microbe-web](https://github.com/OpenIPC/microbe-web), [yaml-cli](https://github.com/OpenIPC/yaml-cli) |
-| [Maxim Chertov](https://web.telegram.org/#/im?p=@mAX3773)        | co-founder of the OpenIPC project | mini |
+| [Maxim Chertov](https://web.telegram.org/#/im?p=@mAX3773)        | co-founder of the OpenIPC project | [mini](https://github.com/OpenIPC/mini) |
 | [Paul Philippov](https://web.telegram.org/#/im?p=@themactep)     | main participant                  | [microbe-web](https://github.com/OpenIPC/microbe-web) |
 | [Sergey Sharshunov](https://web.telegram.org/#/im?p=@USSSSSH)    | co-founder of the OpenIPC project | [burn](https://github.com/OpenIPC/burn) |
 | [Temirkhan Myrzamadi](https://web.telegram.org/#/im?p=@hirrolot) | main participant                  | [smolrtsp](https://github.com/OpenIPC/smolrtsp)
