@@ -71,4 +71,4 @@ We would be grateful for the feedback and suggestions.
 | [Paul Philippov](https://web.telegram.org/#/im?p=@themactep)     | main participant                  | [microbe-web](https://github.com/OpenIPC/microbe-web) |
 | [Sergey Sharshunov](https://web.telegram.org/#/im?p=@USSSSSH)    | co-founder of the OpenIPC project | [burn](https://github.com/OpenIPC/burn) |
 | [Temirkhan Myrzamadi](https://web.telegram.org/#/im?p=@hirrolot) | main participant                  | [smolrtsp](https://github.com/OpenIPC/smolrtsp)
-| [Vasiliy](https://web.telegram.org/#/im?p=@?)                    | general facilitator               |  |
+| [Vasiliy Yakovlev](https://web.telegram.org/#/im?p=@#)           | general facilitator               |  |
