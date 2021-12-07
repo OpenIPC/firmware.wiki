@@ -23,6 +23,17 @@ pqtools:Waiting for connection from client!
 
 #### Run server module on XM boards
 
+For sake of simplicity we wse public NFS server:
+
+```console
+$ mount -o nolock 95.217.179.189:/srv/ro /utils/
+$ cd /utils/ittb_ev300_V1.0.1.2/
+$ LD_LIBRARY_PATH=lib ./ittb_control
+
+...
+pqtools:Waiting for connection from client!
+```
+
 #### Run client software on Windows
 
 * [Download](https://ssd.mathworks.com/supportfiles/MCR_Runtime/R2012a/MCR_R2012a_win32_installer.exe) and install MATLAB Compiler Runtime.
