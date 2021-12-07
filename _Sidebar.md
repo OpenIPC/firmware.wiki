@@ -31,6 +31,7 @@
   * [Bug reports](https://github.com/OpenIPC/firmware/issues)
 * Roadmap
   * [ToDo](todo_all)
+  * [Discussion (ru)](discussion_ru)
   * [Developers](developers)
 
 -----
