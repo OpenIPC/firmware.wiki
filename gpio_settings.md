@@ -69,6 +69,14 @@
 
 -----
 
+### Uniview boards
+
+| Processor   | IRCUT1 | IRCUT2 | LIGHT | DEVICE ID                |
+|-------------|--------|--------|-------|--------------------------|
+| Hi3516Ev300 | 63     | 67     | 64    | Rostelecom IPC8232SWC-WE |
+
+-----
+
 ### XM boards
 
 | Processor   | IRCUT1 | IRCUT2 | IRSTATUS | IRCTL | ALM_IN | ALM_OUT | ETH_ACT | ETH_STA | RESET | USB_ENA |
