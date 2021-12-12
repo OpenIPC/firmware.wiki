@@ -22,7 +22,7 @@
   * [YouTube streaming](YouTube-streaming)
   * [WiFi XM530](wifi_xm530)
 * Firmware
-  * [Latest from GitHub](https://github.com/OpenIPC/firmware/releases/tag/latest)
+  * [Releases in GitHub](https://github.com/OpenIPC/firmware/releases/tag/latest)
   * [Releases in Telegram](https://t.me/s/openipc_dev)
   * [Source code](source_code)
 * Development
