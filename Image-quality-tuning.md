@@ -1,3 +1,11 @@
+## Overview
+
+Each SoC manufacturer has its own software to adjust picture quality:
+
+* HiSilicon - PQTools
+* Novatek - isptool
+* Fullhan - Coolview
+
 ## HiSilicon based boards
 
 ### EV300 family
