@@ -23,7 +23,7 @@
   * [WiFi XM530](wifi_xm530)
 * Firmware
   * [Latest from GitHub](https://github.com/OpenIPC/firmware/releases/tag/latest)
-  * [Honey from Telegram](https://t.me/s/openipc_dev)
+  * [Releases in Telegram](https://t.me/s/openipc_dev)
   * [Source code](source_code)
 * Development
   * [FFMPEG usage](dev_ffmpeg_usage)
