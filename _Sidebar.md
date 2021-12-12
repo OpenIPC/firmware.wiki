@@ -1,4 +1,4 @@
-![OpenIPC logo](https://openipc.org/images/logo_openipc.png "OpenIPC logo")
+![OpenIPC logo](https://cdn.themactep.com/images/logo_openipc.png "OpenIPC logo")
 
 # Navigation Menu
 
