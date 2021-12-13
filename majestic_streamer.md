@@ -63,7 +63,7 @@ Night API endpoint (make sure `nightAPI` in `nightMode` is enabled or use it fro
 
 * http://192.168.1.10/night/on - Turn on night mode
 * http://192.168.1.10/night/off - Turn off night mode (set to day)
-* http://192.168.1.10/night/invert - Invert current mode
+* http://192.168.1.10/night/toggle - Toggle current mode
 
 ### Monitoring
 
