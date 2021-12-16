@@ -14,6 +14,7 @@
   * [System features](system_features)
   * [Majestic streamer](majestic_streamer)
   * [Microbe WEB interface](microbe-web)
+  * [Upgrade firmware](sysupgrade)
   * [Image quality tuning](Image-quality-tuning)
   * [Memory tuning](Memory-tuning)
   * [Using ipctool](example_ipctool)
