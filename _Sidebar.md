@@ -30,6 +30,8 @@
   * [FFMPEG usage](dev_ffmpeg_usage)
 * Device Integration
   * [Kernel configuration](integration_kernel)
+* Specialized device settings
+  * [Switcam HS303(v2)](special_hs303v2)
 * Contacts
   * [Bug reports](https://github.com/OpenIPC/firmware/issues)
 * Roadmap
