@@ -28,6 +28,8 @@
   * [Source code](source_code)
 * Development
   * [FFMPEG usage](dev_ffmpeg_usage)
+* Device Integration
+  * [Kernel Configuration](integration_kernel)
 * Contacts
   * [Bug reports](https://github.com/OpenIPC/firmware/issues)
 * Roadmap
