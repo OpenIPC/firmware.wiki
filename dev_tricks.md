@@ -1,5 +1,5 @@
 ## Interesting tricks
 
-### Granting viewing access to a remote console
+### Sharing output of a command via web
 
-`ps -ax | nc seashells.io 1337`
+`<command> | nc seashells.io 1337`
