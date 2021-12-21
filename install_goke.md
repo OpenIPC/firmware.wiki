@@ -33,7 +33,7 @@ run uk; run ur; reset            <= Flash kernel, rootfs and reboot device
 run uk; run ur; reset
 ```
 
-### A trick for GK7205V300+IMX323 users
+### A trick for GK7205V300+IMX335 users
 ```
 echo -e "!/bin/sh\n\ndevmem 0x120100f0 32 0x19\n" >/etc/init.d/S96trick; chmod +x /etc/init.d/S96trick
 ```
