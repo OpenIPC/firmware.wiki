@@ -61,6 +61,14 @@
 
 -----
 
+### JUAN boards (Sannce)
+
+| Processor   | IRCUT1 | IRCUT2 | IRSTATUS      | TESTED BOARDS | DEVICE ID |
+|-------------|--------|--------|---------------|---------------|-----------|
+| Hi3518Ev200 | 65     | 64     | 62 (inverted) | 18EV200_V205P | N18EV2W   |
+
+------
+
 ### Tiandy boards
 
 | Processor   | IRCUT1 | IRCUT2 | IRSTATUS | IRCTL | RESET |
