@@ -27,6 +27,7 @@
   * [Releases in Telegram](https://t.me/s/openipc_dev)
   * [Source code](source_code)
 * Development
+  * [Interesting tricks](dev_tricks)
   * [FFMPEG usage](dev_ffmpeg_usage)
 * Device Integration
   * [Kernel configuration](integration_kernel)
