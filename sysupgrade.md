@@ -15,5 +15,7 @@ Try first update kernel:
 If it doesn't help use option --force:
 `sysupgrade -r --force`
 
+
 If you caught a glitch:
+
 `curl -k -L -o /usr/sbin/sysupgrade "https://raw.githubusercontent.com/OpenIPC/firmware/master/general/overlay/usr/sbin/sysupgrade"`
