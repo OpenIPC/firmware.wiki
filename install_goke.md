@@ -39,3 +39,17 @@ run uk; run ur; reset
 echo -e "!/bin/sh\n\ndevmem 0x120100f0 32 0x19\n" >/etc/init.d/S96trick; chmod +x /etc/init.d/S96trick
 ```
 Alternative way [here](https://github.com/OpenIPC/firmware/pull/117/files)
+
+-----
+
+### Danger zone
+
+You have the option to always update the bootloader. 
+
+However, you should have the knowledge and replace the bootloader [file](https://github.com/OpenIPC/firmware/releases/tag/latest) name.
+
+```
+mw.b 0x42000000 ff 1000000; tftp 0x42000000 u-boot-gk7xxxxxxxx-beta.bin; sf probe 0
+sf erase 0x0 0x50000; sf write 0x42000000 0x0 ${filesize}
+reset
+```
