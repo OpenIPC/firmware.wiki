@@ -56,6 +56,7 @@ firstboot
 ### Danger zone
 
 You have the option to always update the bootloader. 
+
 However, you should have the knowledge and replace the bootloader [file](https://github.com/OpenIPC/firmware/releases/tag/latest) name.
 
 ```
