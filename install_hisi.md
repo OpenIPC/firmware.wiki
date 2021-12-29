@@ -62,4 +62,5 @@ However, you should have the knowledge and replace the bootloader [file](https:/
 ```
 mw.b 0x42000000 ff 1000000; tftp 0x42000000 u-boot-hi3516xxxxx-beta.bin; sf probe 0
 sf erase 0x0 0x50000; sf write 0x42000000 0x0 ${filesize}
+reset
 ```
