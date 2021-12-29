@@ -51,3 +51,14 @@ set_allocator hisi
 firstboot
 ```
 
+-----
+
+### Danger zone
+
+You have the option to always update the bootloader. 
+However, you should have the knowledge and replace the bootloader [file](https://github.com/OpenIPC/firmware/releases/tag/latest) name.
+
+```
+mw.b 0x42000000 ff 1000000; tftp 0x42000000 u-boot-hi3516xxxxx-beta.bin; sf probe 0
+sf erase 0x0 0x50000; sf write 0x42000000 0x0 ${filesize}
+```
