@@ -44,7 +44,7 @@ cd /lib/modules/3.0.101\+/xiongmai/
 /usr/bin/load_xiongmai
 ```
 
-### Kernel issue
+### Known issues
 
 For Linux kernel built with original toolchain (gcc 4.9.2) everything works as expected, but with the same config with OpenIPC toolchain (gcc 7.5.0) pty (and only pty) doesn’t work, weird and also ran out of ideas how to fix it
 https://t.me/openipc/20225
