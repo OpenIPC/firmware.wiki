@@ -8,6 +8,7 @@
 * **Installation**
   * [Goke based boards](install_goke)
   * [HiSilicon based boards](install_hisi)
+  * [Novatek based boards](install_novatek)
   * [SigmaStar based boards](install_ssc335)
   * [XM510 based boards](install_xm510)
   * [XM530 based boards](install_xm530)
