@@ -15,6 +15,7 @@
 | Processor   | IRCUT1 | IRCUT2 | LIGHT | USB_ENA |
 |-------------|--------|--------|-------|---------|
 | Gk7205v200  |        |        |       | 9 (invert value) |
+| Gk7205v300  | 10     | 11     |       | 7 (invert value) |
 |             |        |        |       |         |
 | Hi3516Cv100 |
 | Hi3516Cv200 |
